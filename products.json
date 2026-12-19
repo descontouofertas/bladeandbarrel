@@ -1366,7 +1366,7 @@
    "id": "american-crew-3in1",
    "store": "Amazon",
    "brand": "American Crew",
-   "title": "3-in-1 Shampoo, Conditioner & Body Wash",
+   "title": "3-in-1 Classic Shampoo, Conditioner & Body Wash 450 ml",
    "kind": "3-in-1 wash",
    "category": "hair",
    "tags": [
@@ -1381,28 +1381,30 @@
     "fr": "Un seul flacon pour cheveux et corps. Parfait pour le sac de sport.",
     "pt": "Um frasco para cabelo e corpo. Perfeito para a mochila da academia.",
     "es": "Un bote para pelo y cuerpo. Perfecto para la bolsa del gym."
-   }
+   },
+   "image": "p-american-crew-3in1.jpg"
   },
   {
    "id": "ordinary-caffeine-eye",
    "store": "Amazon",
-   "brand": "The Ordinary",
-   "title": "Caffeine Solution 5% + EGCG",
+   "brand": "Principia",
+   "title": "Mix-02 Eye & Face Serum, 5% Caffeine 30 ml",
    "kind": "Eye serum",
    "category": "skincare",
    "tags": [
     "budget"
    ],
-   "why": "Helps with puffy eyes and dark circles after short nights.",
-   "search": "The Ordinary Caffeine Solution 5% EGCG",
+   "why": "5% caffeine with tranexamic and ferulic acid for dark circles, puffiness and dull skin. A Brazilian favourite at a fair price.",
+   "search": "Principia Mix-02 serum cafeina",
    "featured": false,
    "rank": 99937,
    "added": "2026-12-19T14:22:18.605269Z",
    "why_i18n": {
-    "fr": "Aide contre les poches et les cernes après les nuits courtes.",
-    "pt": "Ajuda com olhos inchados e olheiras depois de noites mal dormidas.",
-    "es": "Ayuda con ojeras y bolsas tras noches cortas."
-   }
+    "fr": "5 % de caféine avec acide tranexamique et férulique contre les cernes, les poches et le teint terne. Un favori brésilien à prix juste.",
+    "pt": "5% de cafeína com ácido tranexâmico e ferúlico para olheiras, bolsas e perda de viço. Queridinho brasileiro com preço justo.",
+    "es": "5% de cafeína con ácido tranexámico y ferúlico para ojeras, bolsas y piel apagada. Un favorito brasileño a buen precio."
+   },
+   "image": "p-ordinary-caffeine-eye.jpg"
   },
   {
    "id": "rabanne-1-million",
@@ -1423,28 +1425,30 @@
     "fr": "Cannelle, cuir et ambre. Un grand classique des soirées.",
     "pt": "Canela, couro e âmbar. Um clássico ousado da balada.",
     "es": "Canela, cuero y ámbar. Un clásico atrevido de fiesta."
-   }
+   },
+   "image": "p-rabanne-1-million.jpg"
   },
   {
    "id": "bevel-trimmer",
    "store": "Amazon",
-   "brand": "Bevel",
-   "title": "Pro Trimmer",
-   "kind": "Zero-gap trimmer",
+   "brand": "Wahl",
+   "title": "Micro Groomsman Pen Trimmer (detail + nose/ear)",
+   "kind": "Detail trimmer",
    "category": "beard",
    "tags": [
     "curly"
    ],
-   "why": "Zero-gap trimmer made for coarse and curly beards. Sharp line-ups.",
-   "search": "Bevel trimmer men",
+   "why": "Pen-sized trimmer for sharp beard lines, nose and ears. Runs on one AA battery, fits in any bag.",
+   "search": "Wahl Micro Groomsman pen trimmer",
    "featured": false,
    "rank": 99935,
    "added": "2026-12-19T14:22:18.605269Z",
    "why_i18n": {
-    "fr": "Tondeuse zéro gap pensée pour les barbes épaisses et frisées. Contours nets.",
-    "pt": "Aparador zero-gap feito para barba grossa e crespa. Contornos precisos.",
-    "es": "Recortadora zero-gap para barbas gruesas y rizadas. Perfilados limpios."
-   }
+    "fr": "Tondeuse format stylo pour des contours de barbe nets, le nez et les oreilles. Fonctionne avec une pile AA, tient dans n'importe quel sac.",
+    "pt": "Aparador tamanho caneta para contornos de barba, nariz e orelhas. Funciona com uma pilha AA e cabe em qualquer bolsa.",
+    "es": "Recortadora tamaño bolígrafo para perfilar la barba, nariz y orejas. Funciona con una pila AA y cabe en cualquier bolso."
+   },
+   "image": "p-bevel-trimmer.jpg"
   },
   {
    "id": "dyson-supersonic",
@@ -1463,7 +1467,8 @@
     "fr": "Séchage rapide avec moins d'agression thermique. Un cadeau haut de gamme.",
     "pt": "Seca rápido com menos dano pelo calor. Presente premium.",
     "es": "Seca rápido con menos daño por calor. Un regalo premium."
-   }
+   },
+   "image": "p-dyson-supersonic.jpg"
   },
   {
    "id": "cosrx-snail-men",
@@ -1485,7 +1490,8 @@
     "fr": "Hydratation légère qui apaise la peau après le rasage.",
     "pt": "Hidratação leve que acalma a pele depois de barbear.",
     "es": "Hidratación ligera que calma la piel tras el afeitado."
-   }
+   },
+   "image": "p-cosrx-snail-men.jpg"
   },
   {
    "id": "ysl-y-edp",
