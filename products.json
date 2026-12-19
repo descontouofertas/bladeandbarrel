@@ -246,7 +246,8 @@
     "fr": "La référence des barbiers. Tenue forte et souple, peu de brillance.",
     "pt": "O padrão das barbearias. Fixação forte e flexível, pouco brilho.",
     "es": "El estándar de las barberías. Fijación fuerte y flexible, poco brillo."
-   }
+   },
+   "image": "p-american-crew-fiber.jpg"
   },
   {
    "id": "neutrogena-hydroboost",
@@ -268,82 +269,86 @@
     "fr": "Un gel léger à l'acide hyaluronique. Hydrate sans effet gras.",
     "pt": "Gel leve com ácido hialurônico. Hidrata sem deixar a pele oleosa.",
     "es": "Gel ligero con ácido hialurónico. Hidrata sin dejar sensación grasa."
-   }
+   },
+   "image": "p-neutrogena-hydroboost.jpg"
   },
   {
    "id": "rasasi-hawas",
    "store": "Amazon",
    "brand": "Rasasi",
-   "title": "Hawas for Him EDP 100 ml",
-   "kind": "Fresh aquatic EDP",
+   "title": "Hawas Black for Him EDP 100 ml",
+   "kind": "Dark woody EDP",
    "category": "fragrance",
    "tags": [
     "arabian",
     "longlasting"
    ],
-   "why": "Apple, cinnamon and a sea-breeze freshness. A crowd-pleaser for hot weather.",
-   "search": "Rasasi Hawas for Him",
+   "why": "The darker, evening version of the famous Hawas. Bold bottle, strong projection.",
+   "search": "Rasasi Hawas Black for Him",
    "featured": false,
    "rank": 99988,
    "added": "2026-12-18T23:51:38.104569Z",
    "why_i18n": {
-    "fr": "Pomme, cannelle et fraîcheur marine. Plaît à tout le monde, parfait quand il fait chaud.",
-    "pt": "Maçã, canela e frescor marinho. Agrada todo mundo e é perfeito para o calor.",
-    "es": "Manzana, canela y frescura marina. Gusta a todos y va genial con calor."
-   }
+    "fr": "La version plus sombre, pour le soir, du célèbre Hawas. Flacon marquant, sillage puissant.",
+    "pt": "A versão mais escura e noturna do famoso Hawas. Frasco marcante e ótima projeção.",
+    "es": "La versión más oscura y nocturna del famoso Hawas. Frasco llamativo y gran proyección."
+   },
+   "image": "p-rasasi-hawas.jpg"
   },
   {
    "id": "wahl-lithium",
    "store": "Amazon",
    "brand": "Wahl",
-   "title": "Stainless Steel Lithium Ion 2.0+ Trimmer",
-   "kind": "All-in-one trimmer",
+   "title": "Rechargeable Beard Trimmer, 13 pieces",
+   "kind": "Beard trimmer",
    "category": "beard",
    "tags": [],
-   "why": "Long battery life and solid metal build. A barber brand for home use.",
-   "search": "Wahl Stainless Steel Lithium Ion 2.0 trimmer",
+   "why": "Up to 4 hours of cordless use and USB charging. A barber brand for home use.",
+   "search": "Wahl beard trimmer rechargeable 13 pieces",
    "featured": false,
    "rank": 99987,
    "added": "2026-12-18T23:51:38.104569Z",
    "why_i18n": {
-    "fr": "Grosse autonomie et corps en métal. Une marque de barbier pour la maison.",
-    "pt": "Bateria que dura muito e corpo de metal. Marca de barbeiro para usar em casa.",
-    "es": "Batería de larga duración y cuerpo metálico. Una marca de barbero para casa."
-   }
+    "fr": "Jusqu'à 4 heures sans fil et recharge USB. Une marque de barbier pour la maison.",
+    "pt": "Até 4 horas sem fio e carregamento USB. Uma marca de barbeiro para usar em casa.",
+    "es": "Hasta 4 horas sin cable y carga USB. Una marca de barbero para casa."
+   },
+   "image": "p-wahl-lithium.jpg"
   },
   {
    "id": "suavecito-firme",
    "store": "Amazon",
    "brand": "Suavecito",
-   "title": "Pomade Firme Hold",
-   "kind": "Water-based pomade",
+   "title": "Firme Hold Styling Gel 237 ml",
+   "kind": "Styling gel",
    "category": "hair",
    "tags": [
     "budget"
    ],
-   "why": "Classic slick-back shine that washes out with water.",
-   "search": "Suavecito Pomade Firme Hold",
+   "why": "Strong all-day hold with shine and no white flakes.",
+   "search": "Suavecito Firme Hold Styling Gel",
    "featured": false,
    "rank": 99986,
    "added": "2026-12-18T23:51:38.104569Z",
    "why_i18n": {
-    "fr": "Effet plaqué brillant à l'ancienne, part à l'eau.",
-    "pt": "Brilho clássico de cabelo penteado para trás que sai só com água.",
-    "es": "Brillo clásico peinado hacia atrás que se quita con agua."
-   }
+    "fr": "Tenue forte toute la journée, effet brillant, sans pellicules blanches.",
+    "pt": "Fixação forte o dia todo, com brilho e sem resíduo branco.",
+    "es": "Fijación fuerte todo el día, con brillo y sin escamas blancas."
+   },
+   "image": "p-suavecito-firme.jpg"
   },
   {
    "id": "lrp-effaclar-duo",
    "store": "Amazon",
    "brand": "La Roche-Posay",
-   "title": "Effaclar Duo Acne Treatment",
+   "title": "Effaclar Duo+M Anti-Imperfection Care 40 ml",
    "kind": "Spot treatment",
    "category": "skincare",
    "tags": [
     "oily"
    ],
    "why": "A go-to for breakouts and shiny skin, from a pharmacy brand.",
-   "search": "La Roche-Posay Effaclar Duo",
+   "search": "La Roche-Posay Effaclar Duo+M",
    "featured": false,
    "rank": 99985,
    "added": "2026-12-18T23:51:38.104569Z",
@@ -351,7 +356,8 @@
     "fr": "Une référence contre les boutons et la peau qui brille, d'une marque de pharmacie.",
     "pt": "Referência contra espinhas e pele brilhosa, de uma marca de farmácia.",
     "es": "Un clásico contra granos y brillos, de una marca de farmacia."
-   }
+   },
+   "image": "p-lrp-effaclar-duo.jpg"
   },
   {
    "id": "afnan-9pm",
@@ -373,7 +379,8 @@
     "fr": "Pomme, vanille et ambre. Pensé pour les sorties, pour une fraction du prix des grandes marques.",
     "pt": "Maçã, baunilha e âmbar. Feito para a balada, por uma fração do preço das grifes.",
     "es": "Manzana, vainilla y ámbar. Pensado para salir de noche, por una fracción del precio de las marcas."
-   }
+   },
+   "image": "p-afnan-9pm.jpg"
   },
   {
    "id": "honest-amish-balm",
@@ -395,7 +402,8 @@
     "fr": "Huiles et beurres naturels qui disciplinent la barbe et calment les démangeaisons.",
     "pt": "Óleos e manteigas naturais que domam os fios e acabam com a coceira.",
     "es": "Aceites y mantecas naturales que doman la barba y calman el picor."
-   }
+   },
+   "image": "p-honest-amish-balm.jpg"
   },
   {
    "id": "baxter-sea-salt",
