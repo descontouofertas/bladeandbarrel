@@ -1627,30 +1627,31 @@
   {
    "id": "shea-moisture-men",
    "store": "Amazon",
-   "brand": "SheaMoisture Men",
-   "title": "Beard & Curl Conditioning Oil",
-   "kind": "Curl & beard oil",
+   "brand": "Bossman",
+   "title": "Fortify Intense Beard Conditioner, Unscented 180 ml",
+   "kind": "Beard conditioner",
    "category": "hair",
    "tags": [
     "curly",
     "dry"
    ],
-   "why": "Shea and argan moisture for curly hair and coarse beards.",
-   "search": "SheaMoisture men beard conditioning oil",
+   "why": "Rich leave-in or rinse-out conditioner that softens coarse beards and stops itch. Unscented, so it won't clash with your fragrance.",
+   "search": "Bossman Fortify Beard Conditioner",
    "featured": false,
    "rank": 99926,
    "added": "2026-12-19T14:22:18.605269Z",
    "why_i18n": {
-    "fr": "Karité et argan pour hydrater les cheveux bouclés et les barbes épaisses.",
-    "pt": "Karité e argan para hidratar cabelo cacheado e barba grossa.",
-    "es": "Karité y argán para pelo rizado y barbas gruesas."
-   }
+    "fr": "Après-shampooing riche, à rincer ou non, qui adoucit les barbes rêches et calme les démangeaisons. Sans parfum, il ne gêne pas votre parfum.",
+    "pt": "Condicionador rico, com ou sem enxágue, que amacia barba áspera e acaba com a coceira. Sem perfume, não briga com seu perfume.",
+    "es": "Acondicionador rico, con o sin aclarado, que suaviza la barba áspera y calma el picor. Sin perfume, no choca con tu fragancia."
+   },
+   "image": "p-shea-moisture-men.jpg"
   },
   {
    "id": "dove-men-bodywash",
    "store": "Amazon",
    "brand": "Dove Men+Care",
-   "title": "Clean Comfort Body Wash",
+   "title": "Clean Comfort Body + Face Wash 400 ml",
    "kind": "Body wash",
    "category": "skincare",
    "tags": [
@@ -1666,56 +1667,105 @@
     "fr": "Lave sans dessécher. Un gel douche fiable au quotidien.",
     "pt": "Limpa sem ressecar. Um sabonete líquido confiável para todo dia.",
     "es": "Limpia sin resecar. Un gel de ducha fiable para cada día."
-   }
+   },
+   "image": "p-dove-men-bodywash.jpg"
   },
   {
    "id": "creed-aventus",
    "store": "Amazon",
    "brand": "Creed",
-   "title": "Aventus Eau de Parfum",
-   "kind": "Fruity smoky EDP",
+   "title": "Aventus Cologne 100 ml",
+   "kind": "Fresh woody cologne",
    "category": "fragrance",
    "tags": [
     "longlasting"
    ],
-   "why": "Pineapple, birch and musk. The luxury icon many budget scents try to copy.",
-   "search": "Creed Aventus men 100ml",
+   "why": "The lighter, fresher sibling of Aventus: ginger, mandarin and vetiver. Luxury you can wear every day.",
+   "search": "Creed Aventus Cologne 100ml",
    "featured": false,
    "rank": 99924,
    "added": "2026-12-19T14:22:18.605269Z",
    "why_i18n": {
-    "fr": "Ananas, bouleau et musc. L'icône de luxe que beaucoup de parfums petit prix imitent.",
-    "pt": "Abacaxi, bétula e almíscar. O ícone de luxo que muitos perfumes baratos tentam copiar.",
-    "es": "Piña, abedul y almizcle. El icono de lujo que muchos perfumes baratos imitan."
-   }
+    "fr": "Le petit frère plus frais et léger d'Aventus : gingembre, mandarine et vétiver. Un luxe à porter au quotidien.",
+    "pt": "O irmão mais leve e fresco do Aventus: gengibre, tangerina e vetiver. Luxo para usar todo dia.",
+    "es": "El hermano más ligero y fresco de Aventus: jengibre, mandarina y vetiver. Lujo para llevar a diario."
+   },
+   "image": "p-creed-aventus.jpg"
   },
   {
    "id": "cremo-beard-oil",
    "store": "Amazon",
    "brand": "Cremo",
-   "title": "Beard Oil Forest Blend",
+   "title": "Beard Oil Cedar Forest 30 ml",
    "kind": "Beard oil",
    "category": "beard",
    "tags": [
     "dry",
     "budget"
    ],
-   "why": "Light oil that tames frizz and makes short beards look neater.",
-   "search": "Cremo beard oil",
+   "why": "Tames and conditions coarse beard hair with a warm cedar scent. A few drops are enough.",
+   "search": "Cremo Beard Oil Cedar Forest",
    "featured": false,
    "rank": 99923,
    "added": "2026-12-19T14:22:18.605269Z",
    "why_i18n": {
-    "fr": "Huile légère qui discipline les frisottis et rend la barbe courte plus nette.",
-    "pt": "Óleo leve que doma o frizz e deixa a barba curta mais arrumada.",
-    "es": "Aceite ligero que domina el frizz y ordena la barba corta."
-   }
+    "fr": "Discipline et nourrit les poils rêches avec un parfum chaud de cèdre. Quelques gouttes suffisent.",
+    "pt": "Disciplina e condiciona os fios ásperos da barba com aroma quente de cedro. Poucas gotas bastam.",
+    "es": "Doma y acondiciona el vello áspero de la barba con un cálido aroma a cedro. Bastan unas gotas."
+   },
+   "image": "p-cremo-beard-oil.jpg"
+  },
+  {
+   "id": "king-c-beard-oil",
+   "store": "Amazon",
+   "brand": "King C. Gillette",
+   "title": "Beard Oil 30 ml",
+   "kind": "Beard oil",
+   "category": "beard",
+   "tags": [
+    "dry",
+    "budget"
+   ],
+   "why": "Light oil that softens the beard and calms itch from dry skin underneath. Absorbs fast, no greasy feel.",
+   "search": "King C Gillette Beard Oil",
+   "featured": false,
+   "rank": 99921,
+   "added": "2026-12-19T14:22:18.605269Z",
+   "why_i18n": {
+    "fr": "Huile légère qui adoucit la barbe et calme les démangeaisons de la peau sèche en dessous. Pénètre vite, sans effet gras.",
+    "pt": "Óleo leve que amacia a barba e alivia a coceira da pele seca. Absorve rápido, sem sensação oleosa.",
+    "es": "Aceite ligero que suaviza la barba y calma el picor de la piel seca. Se absorbe rápido, sin sensación grasa."
+   },
+   "image": "p-king-c-beard-oil.jpg"
+  },
+  {
+   "id": "don-alcides-kit",
+   "store": "Amazon",
+   "brand": "Don Alcides",
+   "title": "Beard Kit: Shampoo, Balm & Oil Barba Negra",
+   "kind": "Beard care kit",
+   "category": "beard",
+   "tags": [
+    "dry",
+    "budget"
+   ],
+   "why": "Complete Brazilian beard routine: wash, soften with shea and coconut balm, finish with oil. Great value as a gift.",
+   "search": "Don Alcides kit barba balm oleo shampoo",
+   "featured": false,
+   "rank": 99922,
+   "added": "2026-12-19T14:22:18.605269Z",
+   "why_i18n": {
+    "fr": "Routine barbe complète et brésilienne : laver, adoucir avec un baume karité-coco, finir à l'huile. Excellent rapport qualité-prix en cadeau.",
+    "pt": "Rotina completa de barba: lavar, hidratar com balm de karité e coco e finalizar com óleo. Ótimo custo-benefício para presente.",
+    "es": "Rutina completa para la barba: lavar, suavizar con bálsamo de karité y coco y terminar con aceite. Gran relación calidad-precio como regalo."
+   },
+   "image": "p-don-alcides-kit.jpg"
   },
   {
    "id": "tangle-teezer-men",
    "store": "Amazon",
    "brand": "Tangle Teezer",
-   "title": "The Original Detangling Brush",
+   "title": "The Ultimate Detangler Brush, Black",
    "kind": "Detangling brush",
    "category": "hair",
    "tags": [
@@ -1723,7 +1773,7 @@
     "budget"
    ],
    "why": "Detangles wet or curly hair without pulling.",
-   "search": "Tangle Teezer original detangling brush",
+   "search": "Tangle Teezer Ultimate Detangler black",
    "featured": false,
    "rank": 99922,
    "added": "2026-12-19T14:22:18.605269Z",
@@ -1731,7 +1781,8 @@
     "fr": "Démêle les cheveux mouillés ou bouclés sans tirer.",
     "pt": "Desembaraça cabelo molhado ou cacheado sem puxar.",
     "es": "Desenreda pelo mojado o rizado sin tirones."
-   }
+   },
+   "image": "p-tangle-teezer-men.jpg"
   },
   {
    "id": "native-deodorant",
