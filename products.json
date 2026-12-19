@@ -820,7 +820,7 @@
    "id": "cremo-shave-cream",
    "store": "Amazon",
    "brand": "Cremo",
-   "title": "Original Shave Cream",
+   "title": "Shave Cream French Lavender 177 ml",
    "kind": "Shave cream",
    "category": "beard",
    "tags": [
@@ -828,7 +828,7 @@
     "budget"
    ],
    "why": "A slick cream that lets the razor glide. Fewer nicks, less redness.",
-   "search": "Cremo Original Shave Cream",
+   "search": "Cremo Shave Cream French Lavender",
    "featured": false,
    "rank": 99963,
    "added": "2026-12-18T23:51:38.104569Z",
@@ -836,20 +836,21 @@
     "fr": "Une crème glissante qui fait glisser le rasoir. Moins de coupures, moins de rougeurs.",
     "pt": "Creme deslizante que faz a lâmina correr. Menos cortes e menos vermelhidão.",
     "es": "Crema deslizante que hace correr la cuchilla. Menos cortes y menos rojez."
-   }
+   },
+   "image": "p-cremo-shave-cream.jpg"
   },
   {
    "id": "wahl-color-pro",
    "store": "Amazon",
    "brand": "Wahl",
-   "title": "Color Pro Haircut Kit",
+   "title": "Color Pro Plus Haircut Kit with color-coded guards",
    "kind": "Hair clipper",
    "category": "hair",
    "tags": [
     "budget"
    ],
    "why": "Color-coded guards make home haircuts easy. Pays for itself in two cuts.",
-   "search": "Wahl Color Pro Complete Haircut Kit",
+   "search": "Wahl Color Pro Plus haircut kit",
    "featured": false,
    "rank": 99962,
    "added": "2026-12-18T23:51:38.104569Z",
@@ -857,13 +858,14 @@
     "fr": "Des sabots de couleur pour se couper les cheveux facilement. Rentabilisé en deux coupes.",
     "pt": "Pentes coloridos facilitam cortar o cabelo em casa. Se paga em dois cortes.",
     "es": "Peines de colores para cortarse el pelo en casa. Se paga en dos cortes."
-   }
+   },
+   "image": "p-wahl-color-pro.jpg"
   },
   {
    "id": "nivea-post-shave",
    "store": "Amazon",
    "brand": "Nivea Men",
-   "title": "Sensitive Post Shave Balm",
+   "title": "Maximum Hydration Post Shave Balm 100 ml, pack of 3",
    "kind": "After-shave balm",
    "category": "skincare",
    "tags": [
@@ -871,7 +873,7 @@
     "budget"
    ],
    "why": "Calms redness and razor burn after shaving. No alcohol sting.",
-   "search": "Nivea Men Sensitive Post Shave Balm",
+   "search": "Nivea Men Maximum Hydration Post Shave Balm",
    "featured": false,
    "rank": 99961,
    "added": "2026-12-18T23:51:38.104569Z",
@@ -879,7 +881,8 @@
     "fr": "Calme les rougeurs et le feu du rasoir. Sans alcool qui pique.",
     "pt": "Acalma vermelhidão e irritação depois de barbear. Sem álcool que arde.",
     "es": "Calma la rojez y la irritación tras afeitarse. Sin alcohol que pique."
-   }
+   },
+   "image": "p-nivea-post-shave.jpg"
   },
   {
    "id": "versace-eros",
@@ -900,41 +903,43 @@
     "fr": "Menthe, pomme verte et vanille. Puissant, sucré et fait pour sortir.",
     "pt": "Menta, maçã verde e baunilha. Marcante, adocicado e feito para sair.",
     "es": "Menta, manzana verde y vainilla. Intenso, dulce y hecho para salir."
-   }
+   },
+   "image": "p-versace-eros.jpg"
   },
   {
    "id": "proraso-preshave",
    "store": "Amazon",
    "brand": "Proraso",
-   "title": "Pre-Shave Cream Refreshing",
-   "kind": "Pre-shave",
+   "title": "Shaving Cream Protective, Aloe & Vitamin E 150 ml",
+   "kind": "Shaving cream",
    "category": "beard",
    "tags": [
     "sensitive"
    ],
-   "why": "The Italian barbershop classic. Eucalyptus and menthol prepare tough beards.",
-   "search": "Proraso Pre-Shave Cream Refreshing Eucalyptus",
+   "why": "Italian barbershop classic. Rich lather with aloe and vitamin E to protect sensitive skin.",
+   "search": "Proraso Shaving Cream Protective Aloe Vitamin E",
    "featured": false,
    "rank": 99959,
    "added": "2026-12-18T23:51:38.104569Z",
    "why_i18n": {
-    "fr": "Le classique des barbiers italiens. Eucalyptus et menthol pour préparer les barbes dures.",
-    "pt": "Clássico das barbearias italianas. Eucalipto e mentol preparam barbas grossas.",
-    "es": "El clásico de las barberías italianas. Eucalipto y mentol para barbas duras."
-   }
+    "fr": "Un classique des barbiers italiens. Mousse riche à l'aloe vera et à la vitamine E pour protéger les peaux sensibles.",
+    "pt": "Clássico das barbearias italianas. Espuma rica com aloe vera e vitamina E para proteger a pele sensível.",
+    "es": "Clásico de las barberías italianas. Espuma rica con aloe vera y vitamina E para proteger la piel sensible."
+   },
+   "image": "p-proraso-preshave.jpg"
   },
   {
    "id": "got2b-glued",
    "store": "Amazon",
    "brand": "Schwarzkopf got2b",
-   "title": "Glued Styling Spiking Glue",
+   "title": "got2b Spiked-Up Max Control Styling Gel 251 ml",
    "kind": "Extreme-hold gel",
    "category": "hair",
    "tags": [
     "budget"
    ],
    "why": "Extreme hold that survives wind, sweat and humidity.",
-   "search": "got2b Glued Spiking Glue",
+   "search": "got2b Spiked Up styling gel",
    "featured": false,
    "rank": 99958,
    "added": "2026-12-18T23:51:38.104569Z",
@@ -942,7 +947,8 @@
     "fr": "Tenue extrême qui résiste au vent, à la sueur et à l'humidité.",
     "pt": "Fixação extrema que aguenta vento, suor e umidade.",
     "es": "Fijación extrema que aguanta viento, sudor y humedad."
-   }
+   },
+   "image": "p-got2b-glued.jpg"
   },
   {
    "id": "kiehls-rare-earth",
