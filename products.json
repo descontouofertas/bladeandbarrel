@@ -38,96 +38,100 @@
    "id": "norelco-mg7000",
    "store": "Amazon",
    "brand": "Philips Norelco",
-   "title": "Multigroom 7000 All-in-One Trimmer",
+   "title": "Multigroom 7000 MG7910, 19 pieces",
    "kind": "Beard & body trimmer",
    "category": "beard",
    "tags": [],
-   "why": "23 pieces for beard, hair and body. One tool that replaces the whole drawer.",
-   "search": "Philips Norelco Multigroom 7000 MG7910",
+   "why": "19 pieces for beard, hair and body. One tool that replaces the whole drawer.",
+   "search": "Philips Norelco Multigroom 7000 MG7910/49",
    "featured": false,
    "rank": 99999,
    "added": "2026-12-18T23:51:38.104569Z",
    "why_i18n": {
-    "fr": "23 accessoires pour barbe, cheveux et corps. Un seul appareil remplace tout le tiroir.",
-    "pt": "23 peças para barba, cabelo e corpo. Um aparelho que substitui a gaveta inteira.",
-    "es": "23 piezas para barba, pelo y cuerpo. Un aparato que sustituye todo el cajón."
-   }
+    "fr": "19 accessoires pour barbe, cheveux et corps. Un seul appareil remplace tout le tiroir.",
+    "pt": "19 peças para barba, cabelo e corpo. Um aparelho que substitui a gaveta inteira.",
+    "es": "19 piezas para barba, pelo y cuerpo. Un aparato que sustituye todo el cajón."
+   },
+   "image": "p-norelco-mg7000.jpg"
   },
   {
    "id": "baxter-clay",
    "store": "Amazon",
-   "brand": "Baxter of California",
-   "title": "Clay Pomade",
+   "brand": "1922 by J.M. Keune",
+   "title": "Premium Clay Dry Texturizer 100 ml",
    "kind": "Matte clay",
    "category": "hair",
    "tags": [],
-   "why": "Strong hold, natural matte finish. Restyles with wet hands during the day.",
-   "search": "Baxter of California Clay Pomade",
+   "why": "Dry clay for messy, textured styles with a matte finish. A Dutch barbershop brand.",
+   "search": "1922 by J.M. Keune Premium Clay",
    "featured": false,
    "rank": 99998,
    "added": "2026-12-18T23:51:38.104569Z",
    "why_i18n": {
-    "fr": "Tenue forte, fini mat naturel. Se recoiffe avec les mains humides dans la journée.",
-    "pt": "Fixação forte e acabamento fosco natural. Dá para remodelar com as mãos molhadas.",
-    "es": "Fijación fuerte y acabado mate natural. Se reajusta con las manos mojadas."
-   }
+    "fr": "Argile sèche pour un coiffé texturé et décoiffé, fini mat. Une marque de barbier néerlandaise.",
+    "pt": "Argila seca para penteados texturizados com acabamento fosco. Marca de barbearia holandesa.",
+    "es": "Arcilla seca para peinados texturizados con acabado mate. Una marca de barbería holandesa."
+   },
+   "image": "p-baxter-clay.jpg"
   },
   {
    "id": "cerave-foaming",
    "store": "Amazon",
    "brand": "CeraVe",
-   "title": "Foaming Facial Cleanser",
+   "title": "Air Foam Rebalancing Foaming Cleanser 150 ml",
    "kind": "Face wash",
    "category": "skincare",
    "tags": [
     "oily",
     "budget"
    ],
-   "why": "Removes oil and sweat without drying the skin. The easiest first step of a routine.",
-   "search": "CeraVe Foaming Facial Cleanser",
+   "why": "A light foam with ceramides that removes oil and sweat without drying the skin.",
+   "search": "CeraVe foaming cleanser oily skin",
    "featured": false,
    "rank": 99997,
    "added": "2026-12-18T23:51:38.104569Z",
    "why_i18n": {
-    "fr": "Enlève le sébum et la transpiration sans dessécher. Le premier geste le plus simple.",
-    "pt": "Tira oleosidade e suor sem ressecar. O primeiro passo mais fácil da rotina.",
-    "es": "Quita grasa y sudor sin resecar. El primer paso más fácil de la rutina."
-   }
+    "fr": "Une mousse légère aux céramides qui enlève le sébum et la transpiration sans dessécher.",
+    "pt": "Espuma leve com ceramidas que tira oleosidade e suor sem ressecar a pele.",
+    "es": "Espuma ligera con ceramidas que quita grasa y sudor sin resecar la piel."
+   },
+   "image": "p-cerave-foaming.jpg"
   },
   {
    "id": "lattafa-khamrah",
    "store": "Amazon",
    "brand": "Lattafa",
-   "title": "Khamrah Eau de Parfum 100 ml",
-   "kind": "Warm gourmand EDP",
+   "title": "Khamrah Qahwa Eau de Parfum 100 ml",
+   "kind": "Coffee gourmand EDP",
    "category": "fragrance",
    "tags": [
     "arabian",
     "longlasting"
    ],
-   "why": "Dates, cinnamon and praline. A warm, sweet evening scent that lasts all night.",
-   "search": "Lattafa Khamrah Eau de Parfum",
+   "why": "Coffee, cardamom and praline. The coffee version of the viral Khamrah, warm and long-lasting.",
+   "search": "Lattafa Khamrah Qahwa Eau de Parfum",
    "featured": false,
    "rank": 99996,
    "added": "2026-12-18T23:51:38.104569Z",
    "why_i18n": {
-    "fr": "Dattes, cannelle et praliné. Un parfum chaud et sucré pour le soir, qui tient toute la nuit.",
-    "pt": "Tâmaras, canela e praliné. Um perfume quente e adocicado para a noite, que dura até o fim.",
-    "es": "Dátiles, canela y praliné. Un aroma cálido y dulce de noche que dura toda la velada."
-   }
+    "fr": "Café, cardamome et praliné. La version café du célèbre Khamrah, chaude et tenace.",
+    "pt": "Café, cardamomo e praliné. A versão café do famoso Khamrah, quente e duradoura.",
+    "es": "Café, cardamomo y praliné. La versión café del famoso Khamrah, cálida y duradera."
+   },
+   "image": "p-lattafa-khamrah.jpg"
   },
   {
    "id": "oneblade-360",
    "store": "Amazon",
    "brand": "Philips",
-   "title": "OneBlade 360 Face + Body",
+   "title": "OneBlade Face + Body, Original blade",
    "kind": "Hybrid trimmer-shaver",
    "category": "beard",
    "tags": [
     "sensitive"
    ],
    "why": "Trims, edges and shaves without razor burn. Best for stubble and clean lines.",
-   "search": "Philips OneBlade 360 Face Body",
+   "search": "Philips OneBlade Face Body",
    "featured": false,
    "rank": 99995,
    "added": "2026-12-18T23:51:38.104569Z",
@@ -135,7 +139,8 @@
     "fr": "Tond, dessine et rase sans irritation. Idéal pour la barbe de 3 jours et les contours nets.",
     "pt": "Apara, desenha e raspa sem irritar. Ideal para barba por fazer e contornos.",
     "es": "Recorta, perfila y afeita sin irritación. Ideal para barba de pocos días y contornos."
-   }
+   },
+   "image": "p-oneblade-360.jpg"
   },
   {
    "id": "hanz-claymation",
