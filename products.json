@@ -1917,12 +1917,12 @@
    "id": "gucci-guilty",
    "store": "Amazon",
    "brand": "Gucci",
-   "title": "Guilty Pour Homme Parfum",
+   "title": "Guilty Elixir de Parfum Pour Homme",
    "kind": "Lavender patchouli",
    "category": "fragrance",
    "tags": [],
    "why": "Lavender, rose and patchouli. Smooth and modern for nights out.",
-   "search": "Gucci Guilty Pour Homme Parfum",
+   "search": "Gucci Guilty Elixir de Parfum Pour Homme",
    "featured": false,
    "rank": 99915,
    "added": "2026-12-19T14:22:18.605269Z",
@@ -1930,7 +1930,8 @@
     "fr": "Lavande, rose et patchouli. Doux et moderne pour sortir.",
     "pt": "Lavanda, rosa e patchouli. Suave e moderno para sair.",
     "es": "Lavanda, rosa y pachulí. Suave y moderno para salir."
-   }
+   },
+   "image": "p-gucci-guilty.jpg"
   },
   {
    "id": "seki-edge-clipper",
@@ -1951,34 +1952,36 @@
     "fr": "Un coupe-ongles japonais affûté qui coupe net en une fois.",
     "pt": "Cortador de unhas japonês afiado que corta de uma vez.",
     "es": "Cortaúñas japonés afilado que corta limpio a la primera."
-   }
+   },
+   "image": "p-seki-edge-clipper.jpg"
   },
   {
    "id": "jpg-ultra-male",
    "store": "Amazon",
    "brand": "Jean Paul Gaultier",
-   "title": "Ultra Male EDT Intense",
-   "kind": "Sweet pear vanilla",
+   "title": "Le Male Le Parfum EDP Intense",
+   "kind": "Iris lavender EDP",
    "category": "fragrance",
    "tags": [
     "longlasting"
    ],
-   "why": "Pear, vanilla and lavender. Sweet, loud and made for clubbing.",
-   "search": "Jean Paul Gaultier Ultra Male",
+   "why": "Cardamom, lavender, iris and vanilla in the black torso bottle. Elegant, warm and very long-lasting.",
+   "search": "Jean Paul Gaultier Le Male Le Parfum",
    "featured": false,
    "rank": 99913,
    "added": "2026-12-19T14:22:18.605269Z",
    "why_i18n": {
-    "fr": "Poire, vanille et lavande. Sucré, puissant et fait pour la fête.",
-    "pt": "Pera, baunilha e lavanda. Doce, marcante e feito para a balada.",
-    "es": "Pera, vainilla y lavanda. Dulce, intenso y para salir de fiesta."
-   }
+    "fr": "Cardamome, lavande, iris et vanille dans le flacon buste noir. Élégant, chaud et très tenace.",
+    "pt": "Cardamomo, lavanda, íris e baunilha no frasco preto em forma de torso. Elegante, quente e muito duradouro.",
+    "es": "Cardamomo, lavanda, iris y vainilla en el frasco negro de torso. Elegante, cálido y muy duradero."
+   },
+   "image": "p-jpg-ultra-male.jpg"
   },
   {
    "id": "lattafa-ana-abiyedh",
    "store": "Amazon",
    "brand": "Lattafa",
-   "title": "Ana Abiyedh Eau de Parfum",
+   "title": "Ana Abiyedh Passion Eau de Parfum",
    "kind": "Clean musky EDP",
    "category": "fragrance",
    "tags": [
@@ -1986,7 +1989,7 @@
     "budget"
    ],
    "why": "A clean, soapy musk that smells like fresh laundry. Great everyday budget scent.",
-   "search": "Lattafa Ana Abiyedh",
+   "search": "Lattafa Ana Abiyedh Passion",
    "featured": false,
    "rank": 99912,
    "added": "2026-12-19T14:22:18.605269Z",
@@ -1994,13 +1997,14 @@
     "fr": "Un musc propre et savonneux qui sent le linge frais. Parfait au quotidien pour petit prix.",
     "pt": "Almíscar limpo que lembra roupa lavada. Ótimo perfume barato para o dia a dia.",
     "es": "Almizcle limpio que huele a ropa recién lavada. Ideal y barato para cada día."
-   }
+   },
+   "image": "p-lattafa-ana-abiyedh.jpg"
   },
   {
    "id": "lattafa-oud-mood",
    "store": "Amazon",
    "brand": "Lattafa",
-   "title": "Oud Mood Eau de Parfum",
+   "title": "Oud Mood Elixir Eau de Parfum",
    "kind": "Oud rose EDP",
    "category": "fragrance",
    "tags": [
@@ -2008,7 +2012,7 @@
     "longlasting"
    ],
    "why": "Rich oud and rose. A taste of Arabian perfumery at a small price.",
-   "search": "Lattafa Oud Mood",
+   "search": "Lattafa Oud Mood Elixir",
    "featured": false,
    "rank": 99911,
    "added": "2026-12-19T14:22:18.605269Z",
@@ -2016,29 +2020,31 @@
     "fr": "Oud riche et rose. Un avant-goût de la parfumerie arabe pour petit prix.",
     "pt": "Oud intenso e rosa. Um gostinho da perfumaria árabe por pouco.",
     "es": "Oud intenso y rosa. Un toque de perfumería árabe por poco."
-   }
+   },
+   "image": "p-lattafa-oud-mood.jpg"
   },
   {
    "id": "armaf-cdni-milestone",
    "store": "Amazon",
    "brand": "Armaf",
-   "title": "Club de Nuit Milestone EDP",
-   "kind": "Fresh marine EDP",
+   "title": "Club de Nuit Sillage EDP 105 ml",
+   "kind": "Fresh citrus EDP",
    "category": "fragrance",
    "tags": [
     "arabian",
     "budget"
    ],
-   "why": "Sea salt, violet and sandalwood. A fresh budget pick for hot days.",
-   "search": "Armaf Club de Nuit Milestone",
+   "why": "Fresh, clean citrus and musk with real staying power. A budget favourite for hot days.",
+   "search": "Armaf Club de Nuit Sillage",
    "featured": false,
    "rank": 99910,
    "added": "2026-12-19T14:22:18.605269Z",
    "why_i18n": {
-    "fr": "Sel marin, violette et santal. Un choix frais et pas cher pour la chaleur.",
-    "pt": "Sal marinho, violeta e sândalo. Opção fresca e barata para o calor.",
-    "es": "Sal marina, violeta y sándalo. Fresco y barato para el calor."
-   }
+    "fr": "Agrumes frais et musc propre, avec une vraie tenue. Un favori petit budget pour les jours chauds.",
+    "pt": "Cítricos frescos e almíscar limpo, com ótima fixação. Queridinho barato para dias quentes.",
+    "es": "Cítricos frescos y almizcle limpio, con gran duración. Favorito económico para días calurosos."
+   },
+   "image": "p-armaf-cdni-milestone.jpg"
   },
   {
    "id": "maison-alhambra-kismet",
@@ -2060,20 +2066,21 @@
     "fr": "Chaud, sucré et épicé. Très bonne tenue pour le prix.",
     "pt": "Quente, doce e especiado. Ótimo desempenho pelo preço.",
     "es": "Cálido, dulce y especiado. Gran rendimiento por su precio."
-   }
+   },
+   "image": "p-maison-alhambra-kismet.jpg"
   },
   {
    "id": "natura-kaiak",
    "store": "Amazon",
    "brand": "Natura",
-   "title": "Kaiak Masculino Desodorante Colônia",
+   "title": "Kaiak Urbe Masculino Desodorante Colônia 100 ml",
    "kind": "Fresh aquatic cologne",
    "category": "fragrance",
    "tags": [
     "budget"
    ],
    "why": "A Brazilian classic: fresh, aquatic and easy to wear every day.",
-   "search": "Natura Kaiak Masculino",
+   "search": "Natura Kaiak Urbe masculino",
    "featured": false,
    "rank": 99908,
    "added": "2026-12-19T14:22:18.605269Z",
@@ -2081,7 +2088,8 @@
     "fr": "Un classique brésilien : frais, aquatique et facile à porter tous les jours.",
     "pt": "Um clássico brasileiro: fresco, aquático e fácil de usar todo dia.",
     "es": "Un clásico brasileño: fresco, acuático y fácil de llevar cada día."
-   }
+   },
+   "image": "p-natura-kaiak.jpg"
   },
   {
    "id": "boticario-malbec",
@@ -2102,7 +2110,8 @@
     "fr": "Notes boisées vieillies à l'alcool de vin. Un des parfums masculins les plus vendus au Brésil.",
     "pt": "Notas amadeiradas envelhecidas em álcool vínico. Um dos mais vendidos do Brasil.",
     "es": "Notas amaderadas envejecidas con alcohol de vino. De los más vendidos de Brasil."
-   }
+   },
+   "image": "p-boticario-malbec.jpg"
   }
  ]
 }
