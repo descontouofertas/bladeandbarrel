@@ -1233,14 +1233,14 @@
    "id": "nautica-voyage",
    "store": "Amazon",
    "brand": "Nautica",
-   "title": "Voyage Eau de Toilette 100 ml",
+   "title": "Voyage Intense Eau de Toilette 100 ml",
    "kind": "Fresh aquatic EDT",
    "category": "fragrance",
    "tags": [
     "budget"
    ],
    "why": "Green apple and sea notes. A classic under $20 that still gets compliments.",
-   "search": "Nautica Voyage Eau de Toilette",
+   "search": "Nautica Voyage Intense",
    "featured": false,
    "rank": 99944,
    "added": "2026-12-18T23:51:38.104569Z",
@@ -1248,55 +1248,58 @@
     "fr": "Pomme verte et notes marines. Un classique à moins de 20 $ qui plaît toujours.",
     "pt": "Maçã verde e notas marinhas. Um clássico baratinho que ainda rende elogios.",
     "es": "Manzana verde y notas marinas. Un clásico barato que sigue gustando."
-   }
+   },
+   "image": "p-nautica-voyage.jpg"
   },
   {
    "id": "philips-s5000",
    "store": "Amazon",
    "brand": "Philips",
-   "title": "Shaver Series 5000",
-   "kind": "Rotary shaver",
+   "title": "All-in-One Trimmer Series 5000, 13-in-1",
+   "kind": "All-in-one trimmer",
    "category": "beard",
    "tags": [
     "sensitive"
    ],
-   "why": "Wet or dry rotary shaver that is gentle on the neck.",
-   "search": "Philips Shaver Series 5000",
+   "why": "One waterproof tool for beard, hair, nose and body, with 13 attachments. Usable in the shower.",
+   "search": "Philips All-in-One Trimmer Series 5000 13 in 1",
    "featured": false,
    "rank": 99943,
    "added": "2026-12-19T14:22:18.605269Z",
    "why_i18n": {
-    "fr": "Rasoir rotatif à sec ou sous la douche, doux pour le cou.",
-    "pt": "Barbeador rotativo seco ou molhado, suave no pescoço.",
-    "es": "Afeitadora rotativa en seco o mojado, suave en el cuello."
-   }
+    "fr": "Un seul appareil étanche pour la barbe, les cheveux, le nez et le corps, avec 13 accessoires. Utilisable sous la douche.",
+    "pt": "Um só aparelho à prova d'água para barba, cabelo, nariz e corpo, com 13 acessórios. Pode usar no banho.",
+    "es": "Un solo aparato resistente al agua para barba, cabello, nariz y cuerpo, con 13 accesorios. Se puede usar en la ducha."
+   },
+   "image": "p-philips-s5000.jpg"
   },
   {
    "id": "head-shoulders-men",
    "store": "Amazon",
    "brand": "Head & Shoulders",
-   "title": "Men Ultra Deep Clean Shampoo",
+   "title": "Anti-Itch Anti-Dandruff Shampoo with Eucalyptus 650 ml",
    "kind": "Anti-dandruff shampoo",
    "category": "hair",
    "tags": [
     "budget"
    ],
-   "why": "Everyday anti-dandruff shampoo with a fresh, clean feel.",
-   "search": "Head and Shoulders men deep clean shampoo",
+   "why": "Everyday anti-dandruff shampoo with eucalyptus that calms an itchy scalp. Big bottle, low price per wash.",
+   "search": "Head & Shoulders anticoceira 650ml",
    "featured": false,
    "rank": 99942,
    "added": "2026-12-19T14:22:18.605269Z",
    "why_i18n": {
-    "fr": "Shampoing antipelliculaire du quotidien, sensation fraîche et propre.",
-    "pt": "Xampu anticaspa para o dia a dia com sensação de frescor.",
-    "es": "Champú anticaspa diario con sensación fresca y limpia."
-   }
+    "fr": "Shampooing antipelliculaire du quotidien à l'eucalyptus, qui calme les démangeaisons. Grand format, prix bas par lavage.",
+    "pt": "Shampoo anticaspa do dia a dia com eucalipto que acalma a coceira. Frasco grande, preço baixo por lavagem.",
+    "es": "Champú anticaspa de uso diario con eucalipto que calma el picor. Frasco grande, precio bajo por lavado."
+   },
+   "image": "p-head-shoulders-men.jpg"
   },
   {
    "id": "bulldog-face-wash",
    "store": "Amazon",
    "brand": "Bulldog",
-   "title": "Original Face Wash",
+   "title": "Original Face Wash with Aloe Vera 150 ml, pack of 2",
    "kind": "Face wash",
    "category": "skincare",
    "tags": [
@@ -1311,7 +1314,8 @@
     "fr": "Un nettoyant visage simple pour homme à l'aloe et à l'huile de cameline. Sans parfum agressif.",
     "pt": "Sabonete facial masculino simples com aloe e óleo de camelina. Sem perfume forte.",
     "es": "Limpiador facial masculino simple con aloe y aceite de camelina. Sin aroma fuerte."
-   }
+   },
+   "image": "p-bulldog-face-wash.jpg"
   },
   {
    "id": "davidoff-cool-water",
@@ -1332,29 +1336,31 @@
     "fr": "L'aquatique frais d'origine. Pas cher, propre, parfait dans le sac de sport.",
     "pt": "O aquático fresco original. Barato, limpo e perfeito para a mochila da academia.",
     "es": "El acuático fresco original. Barato, limpio y perfecto para la bolsa del gimnasio."
-   }
+   },
+   "image": "p-davidoff-cool-water.jpg"
   },
   {
    "id": "gillette-skinguard",
    "store": "Amazon",
    "brand": "Gillette",
-   "title": "SkinGuard Sensitive Razor",
-   "kind": "Manual razor",
+   "title": "SkinGuard Sensitive Refill Blades, 8 cartridges",
+   "kind": "Razor blades",
    "category": "beard",
    "tags": [
     "sensitive",
     "budget"
    ],
-   "why": "Designed for skin prone to razor bumps and irritation.",
-   "search": "Gillette SkinGuard Sensitive razor",
+   "why": "Blades designed for sensitive skin and razor bumps. Big refill pack for months of shaving. Fits the SkinGuard handle.",
+   "search": "Gillette SkinGuard refill blades 8",
    "featured": false,
    "rank": 99939,
    "added": "2026-12-19T14:22:18.605269Z",
    "why_i18n": {
-    "fr": "Conçu pour les peaux sujettes aux poils incarnés et aux irritations.",
-    "pt": "Feito para pele com tendência a pelos encravados e irritação.",
-    "es": "Pensado para piel con tendencia a granitos e irritación."
-   }
+    "fr": "Lames conçues pour les peaux sensibles et les poils incarnés. Grosse recharge pour des mois de rasage. Compatibles avec le manche SkinGuard.",
+    "pt": "Lâminas feitas para pele sensível e pelos encravados. Refil grande para meses de barbear. Compatível com o cabo SkinGuard.",
+    "es": "Cuchillas diseñadas para piel sensible y vellos encarnados. Recambio grande para meses de afeitado. Compatibles con el mango SkinGuard."
+   },
+   "image": "p-gillette-skinguard.jpg"
   },
   {
    "id": "american-crew-3in1",
