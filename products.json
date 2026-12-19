@@ -6,7 +6,9 @@
   "fr": "bladebarrel-21",
   "com.br": "navalhabarril-20"
  },
- "extra_files": [],
+ "extra_files": [
+  "products-ae.json"
+ ],
  "products": [
   {
    "id": "lattafa-asad",
