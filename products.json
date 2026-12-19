@@ -557,26 +557,28 @@
     "fr": "Fruité, sucré et puissant. Il se sent de loin et reste plusieurs jours sur les vêtements.",
     "pt": "Frutado, doce e marcante. Projeta longe e fica dias na roupa.",
     "es": "Frutal, dulce e intenso. Se nota de lejos y dura días en la ropa."
-   }
+   },
+   "image": "p-alharamain-amber-oud.jpg"
   },
   {
    "id": "viking-straightener",
    "store": "Amazon",
-   "brand": "Viking Revolution",
-   "title": "Heated Beard Straightener Brush",
+   "brand": "Aberlite",
+   "title": "EDC Beard & Hair Straightener Brush + comb",
    "kind": "Beard straightener",
    "category": "beard",
    "tags": [],
-   "why": "Straightens curly or frizzy beards in a few minutes for a fuller look.",
-   "search": "beard straightener heated brush men",
+   "why": "Heated brush with a digital temperature display. Tames a curly or unruly beard in minutes.",
+   "search": "Aberlite EDC beard straightener",
    "featured": false,
    "rank": 99975,
    "added": "2026-12-18T23:51:38.104569Z",
    "why_i18n": {
-    "fr": "Lisse les barbes frisées en quelques minutes pour un rendu plus fourni.",
-    "pt": "Alisa barbas crespas em poucos minutos para um visual mais cheio.",
-    "es": "Alisa barbas rizadas en pocos minutos para un look más lleno."
-   }
+    "fr": "Brosse chauffante avec affichage numérique de la température. Discipline une barbe frisée ou rebelle en quelques minutes.",
+    "pt": "Escova térmica com visor digital de temperatura. Alinha barba crespa ou rebelde em minutos.",
+    "es": "Cepillo térmico con pantalla digital de temperatura. Domina una barba rizada o rebelde en minutos."
+   },
+   "image": "p-viking-straightener.jpg"
   },
   {
    "id": "mielle-rosemary",
@@ -597,7 +599,8 @@
     "fr": "L'huile au romarin star de TikTok. Nourrit le cuir chevelu et les pointes sèches.",
     "pt": "O óleo de alecrim queridinho do TikTok. Nutre o couro cabeludo e as pontas secas.",
     "es": "El aceite de romero famoso en TikTok. Nutre el cuero cabelludo y las puntas secas."
-   }
+   },
+   "image": "p-mielle-rosemary.jpg"
   },
   {
    "id": "kiehls-facial-fuel",
@@ -616,7 +619,8 @@
     "fr": "Léger, rafraîchissant et pensé pour la peau des hommes. Réveille un visage fatigué en quelques secondes.",
     "pt": "Leve, refrescante e feito para a pele masculina. Desperta o rosto cansado em segundos.",
     "es": "Ligero, refrescante y hecho para piel masculina. Despierta una cara cansada en segundos."
-   }
+   },
+   "image": "p-kiehls-facial-fuel.jpg"
   },
   {
    "id": "dior-sauvage",
@@ -637,20 +641,21 @@
     "fr": "Le parfum masculin le plus vendu au monde. Bergamote fraîche et poivre, il passe partout.",
     "pt": "O perfume masculino mais vendido do mundo. Bergamota fresca e pimenta, combina com tudo.",
     "es": "El perfume masculino más vendido del mundo. Bergamota fresca y pimienta, va con todo."
-   }
+   },
+   "image": "p-dior-sauvage.jpg"
   },
   {
    "id": "cremo-scruff",
    "store": "Amazon",
    "brand": "Cremo",
-   "title": "Beard & Scruff Softener",
+   "title": "2-in-1 Beard Wash & Softener, Wild Mint 177 ml",
    "kind": "Beard softener",
    "category": "beard",
    "tags": [
     "dry"
    ],
    "why": "Softens rough stubble so it stops scratching. Smells great too.",
-   "search": "Cremo Beard Scruff Softener",
+   "search": "Cremo 2-in-1 Beard Wash Softener Wild Mint",
    "featured": false,
    "rank": 99971,
    "added": "2026-12-18T23:51:38.104569Z",
@@ -658,7 +663,8 @@
     "fr": "Adoucit la barbe rêche pour qu'elle ne gratte plus. Et elle sent bon.",
     "pt": "Amacia a barba áspera para parar de pinicar. E ainda deixa um cheiro ótimo.",
     "es": "Suaviza la barba áspera para que deje de raspar. Y huele muy bien."
-   }
+   },
+   "image": "p-cremo-scruff.jpg"
   },
   {
    "id": "pura-dor-biotin",
