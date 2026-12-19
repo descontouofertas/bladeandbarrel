@@ -1512,53 +1512,58 @@
     "fr": "Pomme, sauge et ambre. Un favori moderne qui marche de jour comme de nuit.",
     "pt": "Maçã, sálvia e âmbar. Um queridinho moderno que funciona de dia e de noite.",
     "es": "Manzana, salvia y ámbar. Un favorito moderno para el día y la noche."
-   }
+   },
+   "image": "p-ysl-y-edp.jpg"
   },
   {
    "id": "andis-slimline",
    "store": "Amazon",
-   "brand": "Andis",
-   "title": "Slimline Pro Li Trimmer",
-   "kind": "Detail trimmer",
+   "brand": "Mondial",
+   "title": "SuperGroom-10 Multi-Trimmer Kit, 10 accessories",
+   "kind": "Budget multi-trimmer",
    "category": "beard",
-   "tags": [],
-   "why": "A barber favorite for clean edges and beard lines.",
-   "search": "Andis Slimline Pro Li trimmer",
+   "tags": [
+    "budget"
+   ],
+   "why": "Cheap all-in-one kit for beard, hair, nose and body, with a charging stand that keeps every head in place.",
+   "search": "Mondial SuperGroom-10",
    "featured": false,
    "rank": 99931,
    "added": "2026-12-19T14:22:18.605269Z",
    "why_i18n": {
-    "fr": "Le chouchou des barbiers pour les contours et les lignes de barbe.",
-    "pt": "O queridinho dos barbeiros para contornos e linhas da barba.",
-    "es": "El favorito de los barberos para contornos y líneas de barba."
-   }
+    "fr": "Kit tout-en-un pas cher pour la barbe, les cheveux, le nez et le corps, avec un socle qui range chaque tête.",
+    "pt": "Kit completo e barato para barba, cabelo, nariz e corpo, com base que organiza todos os acessórios.",
+    "es": "Kit todo en uno barato para barba, cabello, nariz y cuerpo, con una base que ordena todos los cabezales."
+   },
+   "image": "p-andis-slimline.jpg"
   },
   {
    "id": "revlon-one-step-men",
    "store": "Amazon",
    "brand": "Remington",
-   "title": "Shortcut Pro Self-Haircut Kit",
-   "kind": "Self-haircut clipper",
+   "title": "Easy Fade Hair Clipper, 19 guards",
+   "kind": "Hair clipper",
    "category": "hair",
    "tags": [
     "budget"
    ],
-   "why": "Round clipper made to cut your own hair in minutes.",
-   "search": "Remington Shortcut Pro self haircut kit",
+   "why": "Made for fades at home: 10 tapered fade guards plus 9 barber guards, up to 50 minutes cordless.",
+   "search": "Remington Easy Fade hair clipper",
    "featured": false,
    "rank": 99930,
    "added": "2026-12-19T14:22:18.605269Z",
    "why_i18n": {
-    "fr": "Tondeuse ronde conçue pour se couper les cheveux seul en quelques minutes.",
-    "pt": "Máquina redonda feita para cortar o próprio cabelo em minutos.",
-    "es": "Máquina redonda para cortarte el pelo tú mismo en minutos."
-   }
+    "fr": "Pensée pour réussir un dégradé à la maison : 10 sabots dégradés et 9 sabots barbier, jusqu'à 50 minutes sans fil.",
+    "pt": "Feita para degradê em casa: 10 pentes de fade e 9 pentes de barbeiro, até 50 minutos sem fio.",
+    "es": "Pensada para degradados en casa: 10 peines de fade y 9 peines de barbero, hasta 50 minutos sin cable."
+   },
+   "image": "p-revlon-one-step-men.jpg"
   },
   {
    "id": "nivea-men-cream",
    "store": "Amazon",
    "brand": "Nivea Men",
-   "title": "Creme (face, body & hands)",
+   "title": "Maximum Hydration 3-in-1 Lotion (body, face & hands) 500 ml",
    "kind": "All-purpose cream",
    "category": "skincare",
    "tags": [
@@ -1566,7 +1571,7 @@
     "budget"
    ],
    "why": "One tin for face, hands and body. Cheap and very moisturizing.",
-   "search": "Nivea Men Creme",
+   "search": "Nivea Men Maximum Hydration 3 in 1 lotion",
    "featured": false,
    "rank": 99929,
    "added": "2026-12-19T14:22:18.605269Z",
@@ -1574,7 +1579,8 @@
     "fr": "Une seule boîte pour visage, mains et corps. Pas chère et très hydratante.",
     "pt": "Uma lata para rosto, mãos e corpo. Barata e muito hidratante.",
     "es": "Una lata para cara, manos y cuerpo. Barata y muy hidratante."
-   }
+   },
+   "image": "p-nivea-men-cream.jpg"
   },
   {
    "id": "acqua-di-gio-profondo",
@@ -1593,20 +1599,21 @@
     "fr": "Notes marines, bergamote et minéraux. Le parfum frais de référence pour l'été et le bureau.",
     "pt": "Notas marinhas, bergamota e minerais. O fresco certeiro para o verão e o escritório.",
     "es": "Notas marinas, bergamota y minerales. El fresco infalible para verano y oficina."
-   }
+   },
+   "image": "p-acqua-di-gio-profondo.jpg"
   },
   {
    "id": "bossman-oil",
    "store": "Amazon",
    "brand": "Bossman",
-   "title": "Beard Oil Magic Scent",
+   "title": "Jelly Beard Oil Stagecoach (tobacco, leather, bourbon) 120 ml",
    "kind": "Beard oil",
    "category": "beard",
    "tags": [
     "dry"
    ],
    "why": "Softens the beard and stops itch, with a scent people love.",
-   "search": "Bossman beard oil",
+   "search": "Bossman Jelly Beard Oil Stagecoach",
    "featured": false,
    "rank": 99927,
    "added": "2026-12-19T14:22:18.605269Z",
@@ -1614,7 +1621,8 @@
     "fr": "Adoucit la barbe et calme les démangeaisons, avec une odeur qui plaît.",
     "pt": "Amacia a barba e acaba com a coceira, com um cheiro que agrada.",
     "es": "Suaviza la barba y calma el picor, con un aroma que gusta."
-   }
+   },
+   "image": "p-bossman-oil.jpg"
   },
   {
    "id": "shea-moisture-men",
