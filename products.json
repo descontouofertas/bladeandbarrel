@@ -163,27 +163,6 @@
    "image": "p-hanz-claymation.jpg"
   },
   {
-   "id": "cerave-am-spf",
-   "store": "Amazon",
-   "brand": "CeraVe",
-   "title": "AM Facial Moisturizing Lotion SPF 30",
-   "kind": "Moisturizer + SPF",
-   "category": "skincare",
-   "tags": [
-    "budget"
-   ],
-   "why": "Moisturizer and sunscreen in one bottle. One product, one step every morning.",
-   "search": "CeraVe AM Facial Moisturizing Lotion SPF 30",
-   "featured": false,
-   "rank": 99993,
-   "added": "2026-12-18T23:51:38.104569Z",
-   "why_i18n": {
-    "fr": "Hydratant et crème solaire en un seul flacon. Un produit, un geste chaque matin.",
-    "pt": "Hidratante e protetor solar no mesmo frasco. Um produto, um passo toda manhã.",
-    "es": "Hidratante y protector solar en un frasco. Un producto, un paso cada mañana."
-   }
-  },
-  {
    "id": "armaf-cdni",
    "store": "Amazon",
    "brand": "Armaf",
@@ -705,27 +684,6 @@
     "es": "Aplicador de bola de acero refrescante para ojos cansados e hinchados por la mañana. Cabe en el bolsillo."
    },
    "image": "p-jack-black-double-duty.jpg"
-  },
-  {
-   "id": "bleu-de-chanel",
-   "store": "Amazon",
-   "brand": "Versace",
-   "title": "Dylan Blue Pour Homme EDT",
-   "kind": "Fresh woody EDT",
-   "category": "fragrance",
-   "tags": [
-    "longlasting"
-   ],
-   "why": "Fresh citrus and woods that work every day, office to evening. A safe blind buy.",
-   "search": "Versace Dylan Blue Pour Homme",
-   "featured": false,
-   "rank": 99968,
-   "added": "2026-12-18T23:51:38.104569Z",
-   "why_i18n": {
-    "fr": "Agrumes frais et bois, du bureau jusqu'au soir. Un achat sûr même sans l'avoir senti.",
-    "pt": "Cítricos frescos e madeiras, do trabalho à noite. Compra segura mesmo sem testar.",
-    "es": "Cítricos frescos y maderas, de la oficina a la noche. Una compra segura sin probarlo."
-   }
   },
   {
    "id": "boar-brush",
