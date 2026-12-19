@@ -1084,14 +1084,14 @@
    "id": "king-c-wash",
    "store": "Amazon",
    "brand": "King C. Gillette",
-   "title": "Beard & Face Wash",
+   "title": "Beard, Face & Hair Wash 350 ml",
    "kind": "Beard wash",
    "category": "beard",
    "tags": [
     "budget"
    ],
    "why": "Cleans beard and skin in one go without stripping the hairs.",
-   "search": "King C Gillette Beard and Face Wash",
+   "search": "King C Gillette Beard Face Hair Wash",
    "featured": false,
    "rank": 99951,
    "added": "2026-12-18T23:51:38.104569Z",
@@ -1099,26 +1099,28 @@
     "fr": "Lave barbe et peau en une fois sans dessécher les poils.",
     "pt": "Limpa barba e pele de uma vez sem ressecar os fios.",
     "es": "Limpia barba y piel de una vez sin resecar el pelo."
-   }
+   },
+   "image": "p-king-c-wash.jpg"
   },
   {
    "id": "reuzel-blue",
    "store": "Amazon",
    "brand": "Reuzel",
-   "title": "Blue Pomade Strong Hold",
-   "kind": "Water-based pomade",
+   "title": "Clay Matte Pomade 95 g",
+   "kind": "Matte clay",
    "category": "hair",
    "tags": [],
-   "why": "The barbershop pomade for slick, shiny styles that rinse out with water.",
-   "search": "Reuzel Blue Pomade",
+   "why": "Medium hold with a natural matte finish. Water-based, so it washes out easily.",
+   "search": "Reuzel Clay Matte Pomade",
    "featured": false,
    "rank": 99950,
    "added": "2026-12-19T14:22:18.605269Z",
    "why_i18n": {
-    "fr": "La pommade de barbier pour les coiffures plaquées et brillantes, part à l'eau.",
-    "pt": "A pomada de barbearia para penteados lisos e brilhantes que sai com água.",
-    "es": "La pomada de barbería para peinados brillantes que se quita con agua."
-   }
+    "fr": "Tenue moyenne et fini mat naturel. À base d'eau, elle part facilement au lavage.",
+    "pt": "Fixação média com acabamento matte natural. À base de água, sai fácil na lavagem.",
+    "es": "Fijación media con acabado mate natural. Base de agua, se quita fácil al lavar."
+   },
+   "image": "p-reuzel-blue.jpg"
   },
   {
    "id": "cerave-pm",
@@ -1160,13 +1162,14 @@
     "fr": "Lavande, bergamote et une sensation de « chemise propre ». Idéal au bureau et quand il fait chaud.",
     "pt": "Lavanda, bergamota e sensação de camisa limpa. Ótimo para o trabalho e dias quentes.",
     "es": "Lavanda, bergamota y sensación de camisa limpia. Ideal para el trabajo y días calurosos."
-   }
+   },
+   "image": "p-prada-luna-rossa-carbon.jpg"
   },
   {
    "id": "braun-series9",
    "store": "Amazon",
    "brand": "Braun",
-   "title": "Series 9 Pro+ Electric Shaver",
+   "title": "Series 9 Pro+ Electric Shaver with SmartCare station",
    "kind": "Electric shaver",
    "category": "beard",
    "tags": [
@@ -1181,39 +1184,41 @@
     "fr": "Le rasage électrique le plus net possible, même sur une barbe de 3 jours.",
     "pt": "O barbear elétrico mais rente possível, até com barba de 3 dias.",
     "es": "El afeitado eléctrico más apurado, incluso con barba de 3 días."
-   }
+   },
+   "image": "p-braun-series9.jpg"
   },
   {
    "id": "dapper-dan-paste",
    "store": "Amazon",
-   "brand": "Dapper Dan",
-   "title": "Matt Paste",
-   "kind": "Matte paste",
+   "brand": "B.URB Mencare",
+   "title": "Grooming para Cabelo Midlands 250 ml",
+   "kind": "Hair grooming tonic",
    "category": "hair",
    "tags": [],
-   "why": "Flexible hold for textured, messy looks with zero shine.",
-   "search": "Dapper Dan Matt Paste",
+   "why": "Pre-styling grooming that thickens hair and adds volume and texture with strong hold. With vitamin B5 and E.",
+   "search": "B.URB Grooming para Cabelo Midlands",
    "featured": false,
    "rank": 99946,
    "added": "2026-12-19T14:22:18.605269Z",
    "why_i18n": {
-    "fr": "Tenue souple pour un look texturé décoiffé, sans brillance.",
-    "pt": "Fixação flexível para visual texturizado, sem brilho.",
-    "es": "Fijación flexible para looks texturizados, sin brillo."
-   }
+    "fr": "Grooming de pré-coiffage qui épaissit le cheveu et ajoute volume et texture, avec une tenue forte. À la vitamine B5 et E.",
+    "pt": "Grooming que engrossa os fios e adiciona volume e textura com alta fixação. Com pró-vitamina B5 e vitamina E.",
+    "es": "Grooming de pre-peinado que engrosa el cabello y aporta volumen y textura con fijación alta. Con vitamina B5 y E."
+   },
+   "image": "p-dapper-dan-paste.jpg"
   },
   {
    "id": "lrp-anthelios-men",
    "store": "Amazon",
    "brand": "La Roche-Posay",
-   "title": "Anthelios Fluid SPF 50",
+   "title": "Anthelios Airlicium+ SPF 50 Oil-Control Dry Touch Fluid",
    "kind": "Daily sunscreen",
    "category": "skincare",
    "tags": [
     "oily"
    ],
    "why": "Invisible, non-greasy sunscreen. Protects against sun spots and early wrinkles.",
-   "search": "La Roche Posay Anthelios SPF 50 fluid",
+   "search": "La Roche-Posay Anthelios Airlicium FPS 50",
    "featured": false,
    "rank": 99945,
    "added": "2026-12-19T14:22:18.605269Z",
@@ -1221,7 +1226,8 @@
     "fr": "Solaire invisible et non gras. Protège des taches et des rides précoces.",
     "pt": "Protetor invisível e sem oleosidade. Protege contra manchas e rugas precoces.",
     "es": "Protector invisible y sin grasa. Protege de manchas y arrugas prematuras."
-   }
+   },
+   "image": "p-lrp-anthelios-men.jpg"
   },
   {
    "id": "nautica-voyage",
