@@ -1,0 +1,1119 @@
+{
+ "updated": "2026-12-18T23:51:38.104569Z",
+ "amazon_tag": "glowfindshq0d-20",
+ "amazon_tags": {
+  "com": "glowfindshq0d-20",
+  "fr": "glowfindshq-21",
+  "com.br": "glowfindshq07-20"
+ },
+ "extra_files": [],
+ "products": [
+  {
+   "id": "lattafa-asad",
+   "store": "Amazon",
+   "brand": "Lattafa",
+   "title": "Asad Eau de Parfum 100 ml",
+   "kind": "Spicy amber EDP",
+   "category": "fragrance",
+   "tags": [
+    "arabian",
+    "longlasting",
+    "budget"
+   ],
+   "why": "Black pepper, tobacco and amber. Often compared to designer scents costing four times more.",
+   "search": "Lattafa Asad Eau de Parfum 100ml",
+   "featured": true,
+   "rank": 1000,
+   "added": "2026-12-18T23:51:38.104569Z",
+   "why_i18n": {
+    "fr": "Poivre noir, tabac et ambre. Souvent comparé à des parfums de créateur quatre fois plus chers.",
+    "pt": "Pimenta-preta, tabaco e âmbar. Muito comparado a perfumes de grife que custam quatro vezes mais.",
+    "es": "Pimienta negra, tabaco y ámbar. Muchos lo comparan con perfumes de diseñador cuatro veces más caros."
+   }
+  },
+  {
+   "id": "norelco-mg7000",
+   "store": "Amazon",
+   "brand": "Philips Norelco",
+   "title": "Multigroom 7000 All-in-One Trimmer",
+   "kind": "Beard & body trimmer",
+   "category": "beard",
+   "tags": [],
+   "why": "23 pieces for beard, hair and body. One tool that replaces the whole drawer.",
+   "search": "Philips Norelco Multigroom 7000 MG7910",
+   "featured": false,
+   "rank": 999,
+   "added": "2026-12-18T23:51:38.104569Z",
+   "why_i18n": {
+    "fr": "23 accessoires pour barbe, cheveux et corps. Un seul appareil remplace tout le tiroir.",
+    "pt": "23 peças para barba, cabelo e corpo. Um aparelho que substitui a gaveta inteira.",
+    "es": "23 piezas para barba, pelo y cuerpo. Un aparato que sustituye todo el cajón."
+   }
+  },
+  {
+   "id": "baxter-clay",
+   "store": "Amazon",
+   "brand": "Baxter of California",
+   "title": "Clay Pomade",
+   "kind": "Matte clay",
+   "category": "hair",
+   "tags": [],
+   "why": "Strong hold, natural matte finish. Restyles with wet hands during the day.",
+   "search": "Baxter of California Clay Pomade",
+   "featured": false,
+   "rank": 998,
+   "added": "2026-12-18T23:51:38.104569Z",
+   "why_i18n": {
+    "fr": "Tenue forte, fini mat naturel. Se recoiffe avec les mains humides dans la journée.",
+    "pt": "Fixação forte e acabamento fosco natural. Dá para remodelar com as mãos molhadas.",
+    "es": "Fijación fuerte y acabado mate natural. Se reajusta con las manos mojadas."
+   }
+  },
+  {
+   "id": "cerave-foaming",
+   "store": "Amazon",
+   "brand": "CeraVe",
+   "title": "Foaming Facial Cleanser",
+   "kind": "Face wash",
+   "category": "skincare",
+   "tags": [
+    "oily",
+    "budget"
+   ],
+   "why": "Removes oil and sweat without drying the skin. The easiest first step of a routine.",
+   "search": "CeraVe Foaming Facial Cleanser",
+   "featured": false,
+   "rank": 997,
+   "added": "2026-12-18T23:51:38.104569Z",
+   "why_i18n": {
+    "fr": "Enlève le sébum et la transpiration sans dessécher. Le premier geste le plus simple.",
+    "pt": "Tira oleosidade e suor sem ressecar. O primeiro passo mais fácil da rotina.",
+    "es": "Quita grasa y sudor sin resecar. El primer paso más fácil de la rutina."
+   }
+  },
+  {
+   "id": "lattafa-khamrah",
+   "store": "Amazon",
+   "brand": "Lattafa",
+   "title": "Khamrah Eau de Parfum 100 ml",
+   "kind": "Warm gourmand EDP",
+   "category": "fragrance",
+   "tags": [
+    "arabian",
+    "longlasting"
+   ],
+   "why": "Dates, cinnamon and praline. A warm, sweet evening scent that lasts all night.",
+   "search": "Lattafa Khamrah Eau de Parfum",
+   "featured": false,
+   "rank": 996,
+   "added": "2026-12-18T23:51:38.104569Z",
+   "why_i18n": {
+    "fr": "Dattes, cannelle et praliné. Un parfum chaud et sucré pour le soir, qui tient toute la nuit.",
+    "pt": "Tâmaras, canela e praliné. Um perfume quente e adocicado para a noite, que dura até o fim.",
+    "es": "Dátiles, canela y praliné. Un aroma cálido y dulce de noche que dura toda la velada."
+   }
+  },
+  {
+   "id": "oneblade-360",
+   "store": "Amazon",
+   "brand": "Philips",
+   "title": "OneBlade 360 Face + Body",
+   "kind": "Hybrid trimmer-shaver",
+   "category": "beard",
+   "tags": [
+    "sensitive"
+   ],
+   "why": "Trims, edges and shaves without razor burn. Best for stubble and clean lines.",
+   "search": "Philips OneBlade 360 Face Body",
+   "featured": false,
+   "rank": 995,
+   "added": "2026-12-18T23:51:38.104569Z",
+   "why_i18n": {
+    "fr": "Tond, dessine et rase sans irritation. Idéal pour la barbe de 3 jours et les contours nets.",
+    "pt": "Apara, desenha e raspa sem irritar. Ideal para barba por fazer e contornos.",
+    "es": "Recorta, perfila y afeita sin irritación. Ideal para barba de pocos días y contornos."
+   }
+  },
+  {
+   "id": "hanz-claymation",
+   "store": "Amazon",
+   "brand": "Hanz de Fuko",
+   "title": "Claymation",
+   "kind": "Texture clay",
+   "category": "hair",
+   "tags": [],
+   "why": "Messy texture and volume for short hair, with zero shine.",
+   "search": "Hanz de Fuko Claymation",
+   "featured": false,
+   "rank": 994,
+   "added": "2026-12-18T23:51:38.104569Z",
+   "why_i18n": {
+    "fr": "Texture décoiffée et volume pour cheveux courts, sans aucune brillance.",
+    "pt": "Textura despojada e volume para cabelo curto, sem brilho nenhum.",
+    "es": "Textura despeinada y volumen para pelo corto, sin nada de brillo."
+   }
+  },
+  {
+   "id": "cerave-am-spf",
+   "store": "Amazon",
+   "brand": "CeraVe",
+   "title": "AM Facial Moisturizing Lotion SPF 30",
+   "kind": "Moisturizer + SPF",
+   "category": "skincare",
+   "tags": [
+    "budget"
+   ],
+   "why": "Moisturizer and sunscreen in one bottle. One product, one step every morning.",
+   "search": "CeraVe AM Facial Moisturizing Lotion SPF 30",
+   "featured": false,
+   "rank": 993,
+   "added": "2026-12-18T23:51:38.104569Z",
+   "why_i18n": {
+    "fr": "Hydratant et crème solaire en un seul flacon. Un produit, un geste chaque matin.",
+    "pt": "Hidratante e protetor solar no mesmo frasco. Um produto, um passo toda manhã.",
+    "es": "Hidratante y protector solar en un frasco. Un producto, un paso cada mañana."
+   }
+  },
+  {
+   "id": "armaf-cdni",
+   "store": "Amazon",
+   "brand": "Armaf",
+   "title": "Club de Nuit Intense Man EDT",
+   "kind": "Smoky citrus EDT",
+   "category": "fragrance",
+   "tags": [
+    "arabian",
+    "longlasting",
+    "budget"
+   ],
+   "why": "Smoky pineapple, birch and musk. One of the most talked-about budget fragrances on the internet.",
+   "search": "Armaf Club de Nuit Intense Man",
+   "featured": false,
+   "rank": 992,
+   "added": "2026-12-18T23:51:38.104569Z",
+   "why_i18n": {
+    "fr": "Ananas fumé, bouleau et musc. Un des parfums petit prix les plus commentés sur internet.",
+    "pt": "Abacaxi defumado, bétula e almíscar. Um dos perfumes baratos mais comentados da internet.",
+    "es": "Piña ahumada, abedul y almizcle. Uno de los perfumes económicos más comentados de internet."
+   }
+  },
+  {
+   "id": "braun-bt7",
+   "store": "Amazon",
+   "brand": "Braun",
+   "title": "Beard Trimmer Series 7",
+   "kind": "Beard trimmer",
+   "category": "beard",
+   "tags": [],
+   "why": "Precision dial with 40 length settings. Keeps a longer beard perfectly even.",
+   "search": "Braun Beard Trimmer Series 7 BT7440",
+   "featured": false,
+   "rank": 991,
+   "added": "2026-12-18T23:51:38.104569Z",
+   "why_i18n": {
+    "fr": "Molette de précision avec 40 longueurs. Garde une barbe longue parfaitement régulière.",
+    "pt": "Seletor de precisão com 40 alturas. Mantém a barba longa bem uniforme.",
+    "es": "Selector de precisión con 40 longitudes. Mantiene una barba larga muy pareja."
+   }
+  },
+  {
+   "id": "american-crew-fiber",
+   "store": "Amazon",
+   "brand": "American Crew",
+   "title": "Fiber",
+   "kind": "Pliable fiber",
+   "category": "hair",
+   "tags": [
+    "budget"
+   ],
+   "why": "The barbershop standard. Strong, flexible hold with a low shine.",
+   "search": "American Crew Fiber",
+   "featured": false,
+   "rank": 990,
+   "added": "2026-12-18T23:51:38.104569Z",
+   "why_i18n": {
+    "fr": "La référence des barbiers. Tenue forte et souple, peu de brillance.",
+    "pt": "O padrão das barbearias. Fixação forte e flexível, pouco brilho.",
+    "es": "El estándar de las barberías. Fijación fuerte y flexible, poco brillo."
+   }
+  },
+  {
+   "id": "neutrogena-hydroboost",
+   "store": "Amazon",
+   "brand": "Neutrogena",
+   "title": "Hydro Boost Water Gel",
+   "kind": "Gel moisturizer",
+   "category": "skincare",
+   "tags": [
+    "dry",
+    "budget"
+   ],
+   "why": "A light gel with hyaluronic acid. Hydrates without feeling greasy.",
+   "search": "Neutrogena Hydro Boost Water Gel",
+   "featured": false,
+   "rank": 989,
+   "added": "2026-12-18T23:51:38.104569Z",
+   "why_i18n": {
+    "fr": "Un gel léger à l'acide hyaluronique. Hydrate sans effet gras.",
+    "pt": "Gel leve com ácido hialurônico. Hidrata sem deixar a pele oleosa.",
+    "es": "Gel ligero con ácido hialurónico. Hidrata sin dejar sensación grasa."
+   }
+  },
+  {
+   "id": "rasasi-hawas",
+   "store": "Amazon",
+   "brand": "Rasasi",
+   "title": "Hawas for Him EDP 100 ml",
+   "kind": "Fresh aquatic EDP",
+   "category": "fragrance",
+   "tags": [
+    "arabian",
+    "longlasting"
+   ],
+   "why": "Apple, cinnamon and a sea-breeze freshness. A crowd-pleaser for hot weather.",
+   "search": "Rasasi Hawas for Him",
+   "featured": false,
+   "rank": 988,
+   "added": "2026-12-18T23:51:38.104569Z",
+   "why_i18n": {
+    "fr": "Pomme, cannelle et fraîcheur marine. Plaît à tout le monde, parfait quand il fait chaud.",
+    "pt": "Maçã, canela e frescor marinho. Agrada todo mundo e é perfeito para o calor.",
+    "es": "Manzana, canela y frescura marina. Gusta a todos y va genial con calor."
+   }
+  },
+  {
+   "id": "wahl-lithium",
+   "store": "Amazon",
+   "brand": "Wahl",
+   "title": "Stainless Steel Lithium Ion 2.0+ Trimmer",
+   "kind": "All-in-one trimmer",
+   "category": "beard",
+   "tags": [],
+   "why": "Long battery life and solid metal build. A barber brand for home use.",
+   "search": "Wahl Stainless Steel Lithium Ion 2.0 trimmer",
+   "featured": false,
+   "rank": 987,
+   "added": "2026-12-18T23:51:38.104569Z",
+   "why_i18n": {
+    "fr": "Grosse autonomie et corps en métal. Une marque de barbier pour la maison.",
+    "pt": "Bateria que dura muito e corpo de metal. Marca de barbeiro para usar em casa.",
+    "es": "Batería de larga duración y cuerpo metálico. Una marca de barbero para casa."
+   }
+  },
+  {
+   "id": "suavecito-firme",
+   "store": "Amazon",
+   "brand": "Suavecito",
+   "title": "Pomade Firme Hold",
+   "kind": "Water-based pomade",
+   "category": "hair",
+   "tags": [
+    "budget"
+   ],
+   "why": "Classic slick-back shine that washes out with water.",
+   "search": "Suavecito Pomade Firme Hold",
+   "featured": false,
+   "rank": 986,
+   "added": "2026-12-18T23:51:38.104569Z",
+   "why_i18n": {
+    "fr": "Effet plaqué brillant à l'ancienne, part à l'eau.",
+    "pt": "Brilho clássico de cabelo penteado para trás que sai só com água.",
+    "es": "Brillo clásico peinado hacia atrás que se quita con agua."
+   }
+  },
+  {
+   "id": "lrp-effaclar-duo",
+   "store": "Amazon",
+   "brand": "La Roche-Posay",
+   "title": "Effaclar Duo Acne Treatment",
+   "kind": "Spot treatment",
+   "category": "skincare",
+   "tags": [
+    "oily"
+   ],
+   "why": "A go-to for breakouts and shiny skin, from a pharmacy brand.",
+   "search": "La Roche-Posay Effaclar Duo",
+   "featured": false,
+   "rank": 985,
+   "added": "2026-12-18T23:51:38.104569Z",
+   "why_i18n": {
+    "fr": "Une référence contre les boutons et la peau qui brille, d'une marque de pharmacie.",
+    "pt": "Referência contra espinhas e pele brilhosa, de uma marca de farmácia.",
+    "es": "Un clásico contra granos y brillos, de una marca de farmacia."
+   }
+  },
+  {
+   "id": "afnan-9pm",
+   "store": "Amazon",
+   "brand": "Afnan",
+   "title": "9 PM Eau de Parfum 100 ml",
+   "kind": "Sweet vanilla EDP",
+   "category": "fragrance",
+   "tags": [
+    "arabian",
+    "budget"
+   ],
+   "why": "Apple, vanilla and amber. Built for nights out, at a fraction of designer prices.",
+   "search": "Afnan 9PM Eau de Parfum",
+   "featured": false,
+   "rank": 984,
+   "added": "2026-12-18T23:51:38.104569Z",
+   "why_i18n": {
+    "fr": "Pomme, vanille et ambre. Pensé pour les sorties, pour une fraction du prix des grandes marques.",
+    "pt": "Maçã, baunilha e âmbar. Feito para a balada, por uma fração do preço das grifes.",
+    "es": "Manzana, vainilla y ámbar. Pensado para salir de noche, por una fracción del precio de las marcas."
+   }
+  },
+  {
+   "id": "honest-amish-balm",
+   "store": "Amazon",
+   "brand": "Honest Amish",
+   "title": "Classic Beard Balm",
+   "kind": "Beard balm",
+   "category": "beard",
+   "tags": [
+    "budget",
+    "dry"
+   ],
+   "why": "Natural oils and butters that tame flyaways and stop beard itch.",
+   "search": "Honest Amish Classic Beard Balm",
+   "featured": false,
+   "rank": 983,
+   "added": "2026-12-18T23:51:38.104569Z",
+   "why_i18n": {
+    "fr": "Huiles et beurres naturels qui disciplinent la barbe et calment les démangeaisons.",
+    "pt": "Óleos e manteigas naturais que domam os fios e acabam com a coceira.",
+    "es": "Aceites y mantecas naturales que doman la barba y calman el picor."
+   }
+  },
+  {
+   "id": "baxter-sea-salt",
+   "store": "Amazon",
+   "brand": "Baxter of California",
+   "title": "Sea Salt Spray",
+   "kind": "Texture spray",
+   "category": "hair",
+   "tags": [],
+   "why": "Beach-day texture and volume before blow-drying. Great for longer hair.",
+   "search": "Baxter of California Sea Salt Spray",
+   "featured": false,
+   "rank": 982,
+   "added": "2026-12-18T23:51:38.104569Z",
+   "why_i18n": {
+    "fr": "Texture et volume « retour de plage » avant le séchage. Top sur cheveux mi-longs.",
+    "pt": "Textura e volume de praia antes do secador. Ótimo para cabelo médio.",
+    "es": "Textura y volumen de playa antes del secador. Ideal para pelo medio."
+   }
+  },
+  {
+   "id": "ordinary-niacinamide",
+   "store": "Amazon",
+   "brand": "The Ordinary",
+   "title": "Niacinamide 10% + Zinc 1%",
+   "kind": "Oil-control serum",
+   "category": "skincare",
+   "tags": [
+    "oily",
+    "budget"
+   ],
+   "why": "Helps with shine and visible pores for less than the price of lunch.",
+   "search": "The Ordinary Niacinamide 10% Zinc 1%",
+   "featured": false,
+   "rank": 981,
+   "added": "2026-12-18T23:51:38.104569Z",
+   "why_i18n": {
+    "fr": "Aide contre la brillance et les pores visibles, pour le prix d'un sandwich.",
+    "pt": "Ajuda com o brilho e os poros aparentes, pelo preço de um lanche.",
+    "es": "Ayuda con el brillo y los poros visibles por menos que un almuerzo."
+   }
+  },
+  {
+   "id": "lattafa-fakhar",
+   "store": "Amazon",
+   "brand": "Lattafa",
+   "title": "Fakhar Black Eau de Parfum",
+   "kind": "Fresh lavender EDP",
+   "category": "fragrance",
+   "tags": [
+    "arabian",
+    "budget"
+   ],
+   "why": "Clean lavender, ginger and woods. An easy everyday scent for work.",
+   "search": "Lattafa Fakhar Black for men",
+   "featured": false,
+   "rank": 980,
+   "added": "2026-12-18T23:51:38.104569Z",
+   "why_i18n": {
+    "fr": "Lavande propre, gingembre et bois. Un parfum facile pour tous les jours au travail.",
+    "pt": "Lavanda limpa, gengibre e madeiras. Um perfume fácil para o dia a dia no trabalho.",
+    "es": "Lavanda limpia, jengibre y maderas. Un aroma fácil para el día a día en el trabajo."
+   }
+  },
+  {
+   "id": "viking-kit",
+   "store": "Amazon",
+   "brand": "Viking Revolution",
+   "title": "Beard Care Kit (oil, balm, brush, comb)",
+   "kind": "Beard kit",
+   "category": "beard",
+   "tags": [
+    "budget"
+   ],
+   "why": "Everything to start a beard routine in one box. A favorite gift.",
+   "search": "Viking Revolution Beard Care Kit",
+   "featured": false,
+   "rank": 979,
+   "added": "2026-12-18T23:51:38.104569Z",
+   "why_i18n": {
+    "fr": "Tout pour commencer une routine barbe dans une seule boîte. Un cadeau qui plaît.",
+    "pt": "Tudo para começar a cuidar da barba numa caixa só. Ótimo presente.",
+    "es": "Todo para empezar a cuidar la barba en una caja. Un regalo que siempre gusta."
+   }
+  },
+  {
+   "id": "nizoral",
+   "store": "Amazon",
+   "brand": "Nizoral",
+   "title": "Anti-Dandruff Shampoo",
+   "kind": "Anti-dandruff shampoo",
+   "category": "hair",
+   "tags": [
+    "budget"
+   ],
+   "why": "A pharmacy shampoo for flakes and an itchy scalp. Use twice a week.",
+   "search": "Nizoral Anti-Dandruff Shampoo",
+   "featured": false,
+   "rank": 978,
+   "added": "2026-12-18T23:51:38.104569Z",
+   "why_i18n": {
+    "fr": "Un shampoing de pharmacie contre les pellicules et le cuir chevelu qui gratte. Deux fois par semaine.",
+    "pt": "Xampu de farmácia contra caspa e coceira no couro cabeludo. Duas vezes por semana.",
+    "es": "Champú de farmacia contra la caspa y el picor. Dos veces por semana."
+   }
+  },
+  {
+   "id": "pc-bha",
+   "store": "Amazon",
+   "brand": "Paula's Choice",
+   "title": "Skin Perfecting 2% BHA Liquid",
+   "kind": "Exfoliant",
+   "category": "skincare",
+   "tags": [
+    "oily"
+   ],
+   "why": "A cult exfoliant for blackheads and rough texture. Use a few nights a week.",
+   "search": "Paula's Choice 2% BHA Liquid Exfoliant",
+   "featured": false,
+   "rank": 977,
+   "added": "2026-12-18T23:51:38.104569Z",
+   "why_i18n": {
+    "fr": "Un exfoliant culte contre les points noirs et le grain de peau irrégulier. Quelques soirs par semaine.",
+    "pt": "Esfoliante cult para cravos e textura irregular. Use algumas noites por semana.",
+    "es": "Exfoliante de culto para puntos negros y textura irregular. Unas noches por semana."
+   }
+  },
+  {
+   "id": "alharamain-amber-oud",
+   "store": "Amazon",
+   "brand": "Al Haramain",
+   "title": "Amber Oud Gold Edition EDP",
+   "kind": "Sweet amber EDP",
+   "category": "fragrance",
+   "tags": [
+    "arabian",
+    "longlasting"
+   ],
+   "why": "Fruity, sweet and loud. Projects far and stays on clothes for days.",
+   "search": "Al Haramain Amber Oud Gold Edition",
+   "featured": false,
+   "rank": 976,
+   "added": "2026-12-18T23:51:38.104569Z",
+   "why_i18n": {
+    "fr": "Fruité, sucré et puissant. Il se sent de loin et reste plusieurs jours sur les vêtements.",
+    "pt": "Frutado, doce e marcante. Projeta longe e fica dias na roupa.",
+    "es": "Frutal, dulce e intenso. Se nota de lejos y dura días en la ropa."
+   }
+  },
+  {
+   "id": "viking-straightener",
+   "store": "Amazon",
+   "brand": "Viking Revolution",
+   "title": "Heated Beard Straightener Brush",
+   "kind": "Beard straightener",
+   "category": "beard",
+   "tags": [],
+   "why": "Straightens curly or frizzy beards in a few minutes for a fuller look.",
+   "search": "beard straightener heated brush men",
+   "featured": false,
+   "rank": 975,
+   "added": "2026-12-18T23:51:38.104569Z",
+   "why_i18n": {
+    "fr": "Lisse les barbes frisées en quelques minutes pour un rendu plus fourni.",
+    "pt": "Alisa barbas crespas em poucos minutos para um visual mais cheio.",
+    "es": "Alisa barbas rizadas en pocos minutos para un look más lleno."
+   }
+  },
+  {
+   "id": "mielle-rosemary",
+   "store": "Amazon",
+   "brand": "Mielle",
+   "title": "Rosemary Mint Scalp & Hair Oil",
+   "kind": "Scalp oil",
+   "category": "hair",
+   "tags": [
+    "curly"
+   ],
+   "why": "A rosemary scalp oil loved on TikTok. Nourishes the scalp and dry ends.",
+   "search": "Mielle Rosemary Mint Scalp Hair Strengthening Oil",
+   "featured": false,
+   "rank": 974,
+   "added": "2026-12-18T23:51:38.104569Z",
+   "why_i18n": {
+    "fr": "L'huile au romarin star de TikTok. Nourrit le cuir chevelu et les pointes sèches.",
+    "pt": "O óleo de alecrim queridinho do TikTok. Nutre o couro cabeludo e as pontas secas.",
+    "es": "El aceite de romero famoso en TikTok. Nutre el cuero cabelludo y las puntas secas."
+   }
+  },
+  {
+   "id": "kiehls-facial-fuel",
+   "store": "Amazon",
+   "brand": "Kiehl's",
+   "title": "Facial Fuel Energizing Moisturizer for Men",
+   "kind": "Men's moisturizer",
+   "category": "skincare",
+   "tags": [],
+   "why": "Light, cooling and made for men's skin. Wakes up a tired face in seconds.",
+   "search": "Kiehl's Facial Fuel Energizing Moisture Treatment for Men",
+   "featured": false,
+   "rank": 973,
+   "added": "2026-12-18T23:51:38.104569Z",
+   "why_i18n": {
+    "fr": "Léger, rafraîchissant et pensé pour la peau des hommes. Réveille un visage fatigué en quelques secondes.",
+    "pt": "Leve, refrescante e feito para a pele masculina. Desperta o rosto cansado em segundos.",
+    "es": "Ligero, refrescante y hecho para piel masculina. Despierta una cara cansada en segundos."
+   }
+  },
+  {
+   "id": "dior-sauvage",
+   "store": "Amazon",
+   "brand": "Dior",
+   "title": "Sauvage Eau de Toilette",
+   "kind": "Fresh spicy EDT",
+   "category": "fragrance",
+   "tags": [
+    "longlasting"
+   ],
+   "why": "The world's best-selling men's fragrance. Fresh bergamot and pepper that works everywhere.",
+   "search": "Dior Sauvage Eau de Toilette",
+   "featured": false,
+   "rank": 972,
+   "added": "2026-12-18T23:51:38.104569Z",
+   "why_i18n": {
+    "fr": "Le parfum masculin le plus vendu au monde. Bergamote fraîche et poivre, il passe partout.",
+    "pt": "O perfume masculino mais vendido do mundo. Bergamota fresca e pimenta, combina com tudo.",
+    "es": "El perfume masculino más vendido del mundo. Bergamota fresca y pimienta, va con todo."
+   }
+  },
+  {
+   "id": "cremo-scruff",
+   "store": "Amazon",
+   "brand": "Cremo",
+   "title": "Beard & Scruff Softener",
+   "kind": "Beard softener",
+   "category": "beard",
+   "tags": [
+    "dry"
+   ],
+   "why": "Softens rough stubble so it stops scratching. Smells great too.",
+   "search": "Cremo Beard Scruff Softener",
+   "featured": false,
+   "rank": 971,
+   "added": "2026-12-18T23:51:38.104569Z",
+   "why_i18n": {
+    "fr": "Adoucit la barbe rêche pour qu'elle ne gratte plus. Et elle sent bon.",
+    "pt": "Amacia a barba áspera para parar de pinicar. E ainda deixa um cheiro ótimo.",
+    "es": "Suaviza la barba áspera para que deje de raspar. Y huele muy bien."
+   }
+  },
+  {
+   "id": "pura-dor-biotin",
+   "store": "Amazon",
+   "brand": "Pura D'or",
+   "title": "Biotin Volumizing Shampoo",
+   "kind": "Volumizing shampoo",
+   "category": "hair",
+   "tags": [],
+   "why": "Gives fine hair a fuller look. Gentle enough for daily use.",
+   "search": "Pura Dor Biotin Shampoo men",
+   "featured": false,
+   "rank": 970,
+   "added": "2026-12-18T23:51:38.104569Z",
+   "why_i18n": {
+    "fr": "Donne un aspect plus fourni aux cheveux fins. Assez doux pour tous les jours.",
+    "pt": "Deixa o cabelo fino com aparência mais cheia. Suave para usar todo dia.",
+    "es": "Da un aspecto más denso al pelo fino. Suave para uso diario."
+   }
+  },
+  {
+   "id": "jack-black-double-duty",
+   "store": "Amazon",
+   "brand": "Jack Black",
+   "title": "Double-Duty Face Moisturizer SPF 20",
+   "kind": "Moisturizer + SPF",
+   "category": "skincare",
+   "tags": [],
+   "why": "A men's grooming classic: moisturizer and SPF that doesn't leave a white cast.",
+   "search": "Jack Black Double-Duty Face Moisturizer SPF 20",
+   "featured": false,
+   "rank": 969,
+   "added": "2026-12-18T23:51:38.104569Z",
+   "why_i18n": {
+    "fr": "Un classique du soin masculin : hydratant et SPF sans traces blanches.",
+    "pt": "Clássico dos cuidados masculinos: hidratante com FPS que não deixa a pele branca.",
+    "es": "Un clásico masculino: hidratante con SPF que no deja rastro blanco."
+   }
+  },
+  {
+   "id": "bleu-de-chanel",
+   "store": "Amazon",
+   "brand": "Chanel",
+   "title": "Bleu de Chanel Eau de Parfum",
+   "kind": "Woody citrus EDP",
+   "category": "fragrance",
+   "tags": [
+    "longlasting"
+   ],
+   "why": "Citrus, incense and woods. The safest 'smells expensive' pick for the office.",
+   "search": "Bleu de Chanel Eau de Parfum",
+   "featured": false,
+   "rank": 968,
+   "added": "2026-12-18T23:51:38.104569Z",
+   "why_i18n": {
+    "fr": "Agrumes, encens et bois. Le choix le plus sûr pour « sentir cher » au bureau.",
+    "pt": "Cítricos, incenso e madeiras. A escolha mais segura para o escritório.",
+    "es": "Cítricos, incienso y maderas. La apuesta más segura para la oficina."
+   }
+  },
+  {
+   "id": "boar-brush",
+   "store": "Amazon",
+   "brand": "ZilberHaar",
+   "title": "Boar Bristle Beard Brush",
+   "kind": "Beard brush",
+   "category": "beard",
+   "tags": [
+    "budget"
+   ],
+   "why": "Spreads oil, trains hairs in one direction and lifts dead skin under the beard.",
+   "search": "boar bristle beard brush",
+   "featured": false,
+   "rank": 967,
+   "added": "2026-12-18T23:51:38.104569Z",
+   "why_i18n": {
+    "fr": "Répartit l'huile, discipline les poils et enlève les peaux mortes sous la barbe.",
+    "pt": "Espalha o óleo, direciona os fios e tira a pele morta embaixo da barba.",
+    "es": "Reparte el aceite, peina los pelos y quita la piel muerta bajo la barba."
+   }
+  },
+  {
+   "id": "cantu-men-leave-in",
+   "store": "Amazon",
+   "brand": "Cantu Men",
+   "title": "Leave-In Conditioner",
+   "kind": "Curl leave-in",
+   "category": "hair",
+   "tags": [
+    "curly",
+    "budget"
+   ],
+   "why": "Shea butter moisture for curls and coils. Less frizz, more definition.",
+   "search": "Cantu Men Leave In Conditioner",
+   "featured": false,
+   "rank": 966,
+   "added": "2026-12-18T23:51:38.104569Z",
+   "why_i18n": {
+    "fr": "Hydratation au beurre de karité pour cheveux bouclés et crépus. Moins de frisottis, plus de définition.",
+    "pt": "Hidratação com manteiga de karité para cachos e crespos. Menos frizz, mais definição.",
+    "es": "Hidratación con manteca de karité para rizos. Menos frizz, más definición."
+   }
+  },
+  {
+   "id": "boj-sun",
+   "store": "Amazon",
+   "brand": "Beauty of Joseon",
+   "title": "Relief Sun Rice + Probiotics SPF 50+",
+   "kind": "Daily sunscreen",
+   "category": "skincare",
+   "tags": [
+    "dry"
+   ],
+   "why": "Sunscreen that feels like a light moisturizer. No grease, no white face.",
+   "search": "Beauty of Joseon Relief Sun SPF50",
+   "featured": false,
+   "rank": 965,
+   "added": "2026-12-18T23:51:38.104569Z",
+   "why_i18n": {
+    "fr": "Une crème solaire qui ressemble à un hydratant léger. Pas de gras, pas de visage blanc.",
+    "pt": "Protetor que parece um hidratante leve. Sem oleosidade e sem rosto branco.",
+    "es": "Protector solar que se siente como una crema ligera. Sin grasa ni cara blanca."
+   }
+  },
+  {
+   "id": "jpg-le-male-elixir",
+   "store": "Amazon",
+   "brand": "Jean Paul Gaultier",
+   "title": "Le Male Elixir Parfum",
+   "kind": "Honey lavender parfum",
+   "category": "fragrance",
+   "tags": [
+    "longlasting"
+   ],
+   "why": "Honey, lavender and tonka. A favorite of young fragrance fans, made for cold nights.",
+   "search": "Jean Paul Gaultier Le Male Elixir",
+   "featured": false,
+   "rank": 964,
+   "added": "2026-12-18T23:51:38.104569Z",
+   "why_i18n": {
+    "fr": "Miel, lavande et tonka. Un chouchou des jeunes fans de parfum, pour les soirées fraîches.",
+    "pt": "Mel, lavanda e fava tonka. Queridinho dos jovens fãs de perfume, para noites frias.",
+    "es": "Miel, lavanda y haba tonka. Favorito de los jóvenes fans del perfume, para noches frías."
+   }
+  },
+  {
+   "id": "cremo-shave-cream",
+   "store": "Amazon",
+   "brand": "Cremo",
+   "title": "Original Shave Cream",
+   "kind": "Shave cream",
+   "category": "beard",
+   "tags": [
+    "sensitive",
+    "budget"
+   ],
+   "why": "A slick cream that lets the razor glide. Fewer nicks, less redness.",
+   "search": "Cremo Original Shave Cream",
+   "featured": false,
+   "rank": 963,
+   "added": "2026-12-18T23:51:38.104569Z",
+   "why_i18n": {
+    "fr": "Une crème glissante qui fait glisser le rasoir. Moins de coupures, moins de rougeurs.",
+    "pt": "Creme deslizante que faz a lâmina correr. Menos cortes e menos vermelhidão.",
+    "es": "Crema deslizante que hace correr la cuchilla. Menos cortes y menos rojez."
+   }
+  },
+  {
+   "id": "wahl-color-pro",
+   "store": "Amazon",
+   "brand": "Wahl",
+   "title": "Color Pro Haircut Kit",
+   "kind": "Hair clipper",
+   "category": "hair",
+   "tags": [
+    "budget"
+   ],
+   "why": "Color-coded guards make home haircuts easy. Pays for itself in two cuts.",
+   "search": "Wahl Color Pro Complete Haircut Kit",
+   "featured": false,
+   "rank": 962,
+   "added": "2026-12-18T23:51:38.104569Z",
+   "why_i18n": {
+    "fr": "Des sabots de couleur pour se couper les cheveux facilement. Rentabilisé en deux coupes.",
+    "pt": "Pentes coloridos facilitam cortar o cabelo em casa. Se paga em dois cortes.",
+    "es": "Peines de colores para cortarse el pelo en casa. Se paga en dos cortes."
+   }
+  },
+  {
+   "id": "nivea-post-shave",
+   "store": "Amazon",
+   "brand": "Nivea Men",
+   "title": "Sensitive Post Shave Balm",
+   "kind": "After-shave balm",
+   "category": "skincare",
+   "tags": [
+    "sensitive",
+    "budget"
+   ],
+   "why": "Calms redness and razor burn after shaving. No alcohol sting.",
+   "search": "Nivea Men Sensitive Post Shave Balm",
+   "featured": false,
+   "rank": 961,
+   "added": "2026-12-18T23:51:38.104569Z",
+   "why_i18n": {
+    "fr": "Calme les rougeurs et le feu du rasoir. Sans alcool qui pique.",
+    "pt": "Acalma vermelhidão e irritação depois de barbear. Sem álcool que arde.",
+    "es": "Calma la rojez y la irritación tras afeitarse. Sin alcohol que pique."
+   }
+  },
+  {
+   "id": "versace-eros",
+   "store": "Amazon",
+   "brand": "Versace",
+   "title": "Eros Eau de Toilette",
+   "kind": "Mint vanilla EDT",
+   "category": "fragrance",
+   "tags": [
+    "longlasting"
+   ],
+   "why": "Mint, green apple and vanilla. Loud, sweet and made for going out.",
+   "search": "Versace Eros Eau de Toilette men",
+   "featured": false,
+   "rank": 960,
+   "added": "2026-12-18T23:51:38.104569Z",
+   "why_i18n": {
+    "fr": "Menthe, pomme verte et vanille. Puissant, sucré et fait pour sortir.",
+    "pt": "Menta, maçã verde e baunilha. Marcante, adocicado e feito para sair.",
+    "es": "Menta, manzana verde y vainilla. Intenso, dulce y hecho para salir."
+   }
+  },
+  {
+   "id": "proraso-preshave",
+   "store": "Amazon",
+   "brand": "Proraso",
+   "title": "Pre-Shave Cream Refreshing",
+   "kind": "Pre-shave",
+   "category": "beard",
+   "tags": [
+    "sensitive"
+   ],
+   "why": "The Italian barbershop classic. Eucalyptus and menthol prepare tough beards.",
+   "search": "Proraso Pre-Shave Cream Refreshing Eucalyptus",
+   "featured": false,
+   "rank": 959,
+   "added": "2026-12-18T23:51:38.104569Z",
+   "why_i18n": {
+    "fr": "Le classique des barbiers italiens. Eucalyptus et menthol pour préparer les barbes dures.",
+    "pt": "Clássico das barbearias italianas. Eucalipto e mentol preparam barbas grossas.",
+    "es": "El clásico de las barberías italianas. Eucalipto y mentol para barbas duras."
+   }
+  },
+  {
+   "id": "got2b-glued",
+   "store": "Amazon",
+   "brand": "Schwarzkopf got2b",
+   "title": "Glued Styling Spiking Glue",
+   "kind": "Extreme-hold gel",
+   "category": "hair",
+   "tags": [
+    "budget"
+   ],
+   "why": "Extreme hold that survives wind, sweat and humidity.",
+   "search": "got2b Glued Spiking Glue",
+   "featured": false,
+   "rank": 958,
+   "added": "2026-12-18T23:51:38.104569Z",
+   "why_i18n": {
+    "fr": "Tenue extrême qui résiste au vent, à la sueur et à l'humidité.",
+    "pt": "Fixação extrema que aguenta vento, suor e umidade.",
+    "es": "Fijación extrema que aguanta viento, sudor y humedad."
+   }
+  },
+  {
+   "id": "kiehls-rare-earth",
+   "store": "Amazon",
+   "brand": "Kiehl's",
+   "title": "Rare Earth Deep Pore Cleansing Mask",
+   "kind": "Clay mask",
+   "category": "skincare",
+   "tags": [
+    "oily"
+   ],
+   "why": "A clay mask that pulls out oil and dirt. Ten minutes, once a week.",
+   "search": "Kiehl's Rare Earth Deep Pore Cleansing Mask",
+   "featured": false,
+   "rank": 957,
+   "added": "2026-12-18T23:51:38.104569Z",
+   "why_i18n": {
+    "fr": "Un masque à l'argile qui absorbe sébum et impuretés. Dix minutes, une fois par semaine.",
+    "pt": "Máscara de argila que tira oleosidade e sujeira. Dez minutos, uma vez por semana.",
+    "es": "Mascarilla de arcilla que absorbe grasa y suciedad. Diez minutos, una vez a la semana."
+   }
+  },
+  {
+   "id": "azzaro-most-wanted",
+   "store": "Amazon",
+   "brand": "Azzaro",
+   "title": "The Most Wanted Parfum",
+   "kind": "Spicy toffee parfum",
+   "category": "fragrance",
+   "tags": [
+    "longlasting"
+   ],
+   "why": "Ginger, toffee and woods. Compliment-getter with strong staying power.",
+   "search": "Azzaro The Most Wanted Parfum",
+   "featured": false,
+   "rank": 956,
+   "added": "2026-12-18T23:51:38.104569Z",
+   "why_i18n": {
+    "fr": "Gingembre, caramel et bois. Il attire les compliments et tient très longtemps.",
+    "pt": "Gengibre, toffee e madeiras. Rende elogios e tem ótima fixação.",
+    "es": "Jengibre, toffee y maderas. Atrae cumplidos y dura muchísimo."
+   }
+  },
+  {
+   "id": "merkur-34c",
+   "store": "Amazon",
+   "brand": "Merkur",
+   "title": "34C Heavy Duty Safety Razor",
+   "kind": "Safety razor",
+   "category": "beard",
+   "tags": [
+    "sensitive"
+   ],
+   "why": "A closer shave with less irritation, and blades cost cents. Lasts a lifetime.",
+   "search": "Merkur 34C safety razor",
+   "featured": false,
+   "rank": 955,
+   "added": "2026-12-18T23:51:38.104569Z",
+   "why_i18n": {
+    "fr": "Rasage de près avec moins d'irritation, et des lames à quelques centimes. Dure toute une vie.",
+    "pt": "Barbear rente com menos irritação e lâminas que custam centavos. Dura a vida toda.",
+    "es": "Afeitado al ras con menos irritación y cuchillas baratísimas. Dura toda la vida."
+   }
+  },
+  {
+   "id": "old-spice-timber",
+   "store": "Amazon",
+   "brand": "Old Spice",
+   "title": "Aluminum-Free Deodorant Timber",
+   "kind": "Deodorant",
+   "category": "skincare",
+   "tags": [
+    "budget"
+   ],
+   "why": "Sandalwood scent that lasts all day. A cheap staple that never disappoints.",
+   "search": "Old Spice Aluminum Free Deodorant Timber",
+   "featured": false,
+   "rank": 954,
+   "added": "2026-12-18T23:51:38.104569Z",
+   "why_i18n": {
+    "fr": "Senteur santal qui tient toute la journée. Un basique pas cher qui ne déçoit jamais.",
+    "pt": "Cheiro de sândalo que dura o dia todo. Um básico barato que nunca decepciona.",
+    "es": "Aroma a sándalo que dura todo el día. Un básico barato que nunca falla."
+   }
+  },
+  {
+   "id": "valentino-born-roma",
+   "store": "Amazon",
+   "brand": "Valentino",
+   "title": "Uomo Born in Roma Intense EDP",
+   "kind": "Vanilla lavender EDP",
+   "category": "fragrance",
+   "tags": [
+    "longlasting"
+   ],
+   "why": "Vanilla, lavender and vetiver. Smooth and sweet without being too much.",
+   "search": "Valentino Uomo Born in Roma Intense",
+   "featured": false,
+   "rank": 953,
+   "added": "2026-12-18T23:51:38.104569Z",
+   "why_i18n": {
+    "fr": "Vanille, lavande et vétiver. Doux et sucré, sans en faire trop.",
+    "pt": "Baunilha, lavanda e vetiver. Suave e adocicado sem exagero.",
+    "es": "Vainilla, lavanda y vetiver. Suave y dulce sin pasarse."
+   }
+  },
+  {
+   "id": "king-c-wash",
+   "store": "Amazon",
+   "brand": "King C. Gillette",
+   "title": "Beard & Face Wash",
+   "kind": "Beard wash",
+   "category": "beard",
+   "tags": [
+    "budget"
+   ],
+   "why": "Cleans beard and skin in one go without stripping the hairs.",
+   "search": "King C Gillette Beard and Face Wash",
+   "featured": false,
+   "rank": 952,
+   "added": "2026-12-18T23:51:38.104569Z",
+   "why_i18n": {
+    "fr": "Lave barbe et peau en une fois sans dessécher les poils.",
+    "pt": "Limpa barba e pele de uma vez sem ressecar os fios.",
+    "es": "Limpia barba y piel de una vez sin resecar el pelo."
+   }
+  },
+  {
+   "id": "prada-luna-rossa-carbon",
+   "store": "Amazon",
+   "brand": "Prada",
+   "title": "Luna Rossa Carbon EDT",
+   "kind": "Clean metallic EDT",
+   "category": "fragrance",
+   "tags": [],
+   "why": "Lavender, bergamot and a clean 'fresh shirt' feel. Great for work and hot days.",
+   "search": "Prada Luna Rossa Carbon Eau de Toilette",
+   "featured": false,
+   "rank": 951,
+   "added": "2026-12-18T23:51:38.104569Z",
+   "why_i18n": {
+    "fr": "Lavande, bergamote et une sensation de « chemise propre ». Idéal au bureau et quand il fait chaud.",
+    "pt": "Lavanda, bergamota e sensação de camisa limpa. Ótimo para o trabalho e dias quentes.",
+    "es": "Lavanda, bergamota y sensación de camisa limpia. Ideal para el trabajo y días calurosos."
+   }
+  },
+  {
+   "id": "nautica-voyage",
+   "store": "Amazon",
+   "brand": "Nautica",
+   "title": "Voyage Eau de Toilette 100 ml",
+   "kind": "Fresh aquatic EDT",
+   "category": "fragrance",
+   "tags": [
+    "budget"
+   ],
+   "why": "Green apple and sea notes. A classic under $20 that still gets compliments.",
+   "search": "Nautica Voyage Eau de Toilette",
+   "featured": false,
+   "rank": 950,
+   "added": "2026-12-18T23:51:38.104569Z",
+   "why_i18n": {
+    "fr": "Pomme verte et notes marines. Un classique à moins de 20 $ qui plaît toujours.",
+    "pt": "Maçã verde e notas marinhas. Um clássico baratinho que ainda rende elogios.",
+    "es": "Manzana verde y notas marinas. Un clásico barato que sigue gustando."
+   }
+  },
+  {
+   "id": "davidoff-cool-water",
+   "store": "Amazon",
+   "brand": "Davidoff",
+   "title": "Cool Water Eau de Toilette",
+   "kind": "Fresh aquatic EDT",
+   "category": "fragrance",
+   "tags": [
+    "budget"
+   ],
+   "why": "The original fresh aquatic. Cheap, clean and perfect for the gym bag.",
+   "search": "Davidoff Cool Water men Eau de Toilette",
+   "featured": false,
+   "rank": 949,
+   "added": "2026-12-18T23:51:38.104569Z",
+   "why_i18n": {
+    "fr": "L'aquatique frais d'origine. Pas cher, propre, parfait dans le sac de sport.",
+    "pt": "O aquático fresco original. Barato, limpo e perfeito para a mochila da academia.",
+    "es": "El acuático fresco original. Barato, limpio y perfecto para la bolsa del gimnasio."
+   }
+  },
+  {
+   "id": "rabanne-1-million",
+   "store": "Amazon",
+   "brand": "Rabanne",
+   "title": "1 Million Eau de Toilette",
+   "kind": "Spicy leather EDT",
+   "category": "fragrance",
+   "tags": [
+    "longlasting"
+   ],
+   "why": "Cinnamon, leather and amber. A bold party classic.",
+   "search": "Rabanne 1 Million Eau de Toilette",
+   "featured": false,
+   "rank": 948,
+   "added": "2026-12-18T23:51:38.104569Z",
+   "why_i18n": {
+    "fr": "Cannelle, cuir et ambre. Un grand classique des soirées.",
+    "pt": "Canela, couro e âmbar. Um clássico ousado da balada.",
+    "es": "Canela, cuero y ámbar. Un clásico atrevido de fiesta."
+   }
+  }
+ ]
+}
