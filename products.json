@@ -670,12 +670,12 @@
    "id": "pura-dor-biotin",
    "store": "Amazon",
    "brand": "Pura D'or",
-   "title": "Biotin Volumizing Shampoo",
+   "title": "Advanced Therapy Shampoo with Biotin 473 ml",
    "kind": "Volumizing shampoo",
    "category": "hair",
    "tags": [],
    "why": "Gives fine hair a fuller look. Gentle enough for daily use.",
-   "search": "Pura Dor Biotin Shampoo men",
+   "search": "Pura d'or Advanced Therapy Shampoo",
    "featured": false,
    "rank": 99970,
    "added": "2026-12-18T23:51:38.104569Z",
@@ -683,46 +683,48 @@
     "fr": "Donne un aspect plus fourni aux cheveux fins. Assez doux pour tous les jours.",
     "pt": "Deixa o cabelo fino com aparência mais cheia. Suave para usar todo dia.",
     "es": "Da un aspecto más denso al pelo fino. Suave para uso diario."
-   }
+   },
+   "image": "p-pura-dor-biotin.jpg"
   },
   {
    "id": "jack-black-double-duty",
    "store": "Amazon",
    "brand": "Jack Black",
-   "title": "Double-Duty Face Moisturizer SPF 20",
-   "kind": "Moisturizer + SPF",
+   "title": "Eye Balm De-Puffing & Cooling Gel 16 g",
+   "kind": "Eye gel",
    "category": "skincare",
    "tags": [],
-   "why": "A men's grooming classic: moisturizer and SPF that doesn't leave a white cast.",
-   "search": "Jack Black Double-Duty Face Moisturizer SPF 20",
+   "why": "Cooling steel-ball applicator for tired, puffy eyes in the morning. Fits in a pocket.",
+   "search": "Jack Black Eye Balm De-Puffing Cooling Gel",
    "featured": false,
    "rank": 99969,
    "added": "2026-12-18T23:51:38.104569Z",
    "why_i18n": {
-    "fr": "Un classique du soin masculin : hydratant et SPF sans traces blanches.",
-    "pt": "Clássico dos cuidados masculinos: hidratante com FPS que não deixa a pele branca.",
-    "es": "Un clásico masculino: hidratante con SPF que no deja rastro blanco."
-   }
+    "fr": "Applicateur à bille en acier rafraîchissant pour les yeux fatigués et gonflés le matin. Tient dans la poche.",
+    "pt": "Aplicador de esfera de aço refrescante para olhos cansados e inchados de manhã. Cabe no bolso.",
+    "es": "Aplicador de bola de acero refrescante para ojos cansados e hinchados por la mañana. Cabe en el bolsillo."
+   },
+   "image": "p-jack-black-double-duty.jpg"
   },
   {
    "id": "bleu-de-chanel",
    "store": "Amazon",
-   "brand": "Chanel",
-   "title": "Bleu de Chanel Eau de Parfum",
-   "kind": "Woody citrus EDP",
+   "brand": "Versace",
+   "title": "Dylan Blue Pour Homme EDT",
+   "kind": "Fresh woody EDT",
    "category": "fragrance",
    "tags": [
     "longlasting"
    ],
-   "why": "Citrus, incense and woods. The safest 'smells expensive' pick for the office.",
-   "search": "Bleu de Chanel Eau de Parfum",
+   "why": "Fresh citrus and woods that work every day, office to evening. A safe blind buy.",
+   "search": "Versace Dylan Blue Pour Homme",
    "featured": false,
    "rank": 99968,
    "added": "2026-12-18T23:51:38.104569Z",
    "why_i18n": {
-    "fr": "Agrumes, encens et bois. Le choix le plus sûr pour « sentir cher » au bureau.",
-    "pt": "Cítricos, incenso e madeiras. A escolha mais segura para o escritório.",
-    "es": "Cítricos, incienso y maderas. La apuesta más segura para la oficina."
+    "fr": "Agrumes frais et bois, du bureau jusqu'au soir. Un achat sûr même sans l'avoir senti.",
+    "pt": "Cítricos frescos e madeiras, do trabalho à noite. Compra segura mesmo sem testar.",
+    "es": "Cítricos frescos y maderas, de la oficina a la noche. Una compra segura sin probarlo."
    }
   },
   {
@@ -744,13 +746,14 @@
     "fr": "Répartit l'huile, discipline les poils et enlève les peaux mortes sous la barbe.",
     "pt": "Espalha o óleo, direciona os fios e tira a pele morta embaixo da barba.",
     "es": "Reparte el aceite, peina los pelos y quita la piel muerta bajo la barba."
-   }
+   },
+   "image": "p-boar-brush.jpg"
   },
   {
    "id": "cantu-men-leave-in",
    "store": "Amazon",
-   "brand": "Cantu Men",
-   "title": "Leave-In Conditioner",
+   "brand": "Cantu",
+   "title": "Shea Butter Leave-In Conditioning Mist 237 ml, pack of 2",
    "kind": "Curl leave-in",
    "category": "hair",
    "tags": [
@@ -758,7 +761,7 @@
     "budget"
    ],
    "why": "Shea butter moisture for curls and coils. Less frizz, more definition.",
-   "search": "Cantu Men Leave In Conditioner",
+   "search": "Cantu Hydrating Leave-In Conditioning Mist",
    "featured": false,
    "rank": 99966,
    "added": "2026-12-18T23:51:38.104569Z",
@@ -766,28 +769,30 @@
     "fr": "Hydratation au beurre de karité pour cheveux bouclés et crépus. Moins de frisottis, plus de définition.",
     "pt": "Hidratação com manteiga de karité para cachos e crespos. Menos frizz, mais definição.",
     "es": "Hidratación con manteca de karité para rizos. Menos frizz, más definición."
-   }
+   },
+   "image": "p-cantu-men-leave-in.jpg"
   },
   {
    "id": "boj-sun",
    "store": "Amazon",
    "brand": "Beauty of Joseon",
-   "title": "Relief Sun Rice + Probiotics SPF 50+",
-   "kind": "Daily sunscreen",
+   "title": "Light On Serum Centella + Vitamin C 30 ml",
+   "kind": "Vitamin C serum",
    "category": "skincare",
    "tags": [
     "dry"
    ],
-   "why": "Sunscreen that feels like a light moisturizer. No grease, no white face.",
-   "search": "Beauty of Joseon Relief Sun SPF50",
+   "why": "Gentle vitamin C with centella to brighten dull skin and even out marks, without stinging.",
+   "search": "Beauty of Joseon Light On Serum Centella Vita C",
    "featured": false,
    "rank": 99965,
    "added": "2026-12-18T23:51:38.104569Z",
    "why_i18n": {
-    "fr": "Une crème solaire qui ressemble à un hydratant léger. Pas de gras, pas de visage blanc.",
-    "pt": "Protetor que parece um hidratante leve. Sem oleosidade e sem rosto branco.",
-    "es": "Protector solar que se siente como una crema ligera. Sin grasa ni cara blanca."
-   }
+    "fr": "Vitamine C douce avec de la centella pour raviver un teint terne et unifier les marques, sans picotements.",
+    "pt": "Vitamina C suave com centella para iluminar a pele opaca e uniformizar marcas, sem arder.",
+    "es": "Vitamina C suave con centella para iluminar la piel apagada y unificar marcas, sin picor."
+   },
+   "image": "p-boj-sun.jpg"
   },
   {
    "id": "jpg-le-male-elixir",
@@ -808,7 +813,8 @@
     "fr": "Miel, lavande et tonka. Un chouchou des jeunes fans de parfum, pour les soirées fraîches.",
     "pt": "Mel, lavanda e fava tonka. Queridinho dos jovens fãs de perfume, para noites frias.",
     "es": "Miel, lavanda y haba tonka. Favorito de los jóvenes fans del perfume, para noches frías."
-   }
+   },
+   "image": "p-jpg-le-male-elixir.jpg"
   },
   {
    "id": "cremo-shave-cream",
