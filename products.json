@@ -159,7 +159,8 @@
     "fr": "Texture décoiffée et volume pour cheveux courts, sans aucune brillance.",
     "pt": "Textura despojada e volume para cabelo curto, sem brilho nenhum.",
     "es": "Textura despeinada y volumen para pelo corto, sin nada de brillo."
-   }
+   },
+   "image": "p-hanz-claymation.jpg"
   },
   {
    "id": "cerave-am-spf",
@@ -203,26 +204,28 @@
     "fr": "Ananas fumé, bouleau et musc. Un des parfums petit prix les plus commentés sur internet.",
     "pt": "Abacaxi defumado, bétula e almíscar. Um dos perfumes baratos mais comentados da internet.",
     "es": "Piña ahumada, abedul y almizcle. Uno de los perfumes económicos más comentados de internet."
-   }
+   },
+   "image": "p-armaf-cdni.jpg"
   },
   {
    "id": "braun-bt7",
    "store": "Amazon",
    "brand": "Braun",
-   "title": "Beard Trimmer Series 7",
-   "kind": "Beard trimmer",
+   "title": "Series 7 All-in-One Trimmer 8-in-1",
+   "kind": "All-in-one trimmer",
    "category": "beard",
    "tags": [],
-   "why": "Precision dial with 40 length settings. Keeps a longer beard perfectly even.",
-   "search": "Braun Beard Trimmer Series 7 BT7440",
+   "why": "Precision dial for beard and hair, plus nose, body and detail heads. 100 minutes of battery.",
+   "search": "Braun Series 7 All-in-One Trimmer 8 in 1",
    "featured": false,
    "rank": 99991,
    "added": "2026-12-18T23:51:38.104569Z",
    "why_i18n": {
-    "fr": "Molette de précision avec 40 longueurs. Garde une barbe longue parfaitement régulière.",
-    "pt": "Seletor de precisão com 40 alturas. Mantém a barba longa bem uniforme.",
-    "es": "Selector de precisión con 40 longitudes. Mantiene una barba larga muy pareja."
-   }
+    "fr": "Molette de précision pour barbe et cheveux, plus têtes nez, corps et précision. 100 minutes d'autonomie.",
+    "pt": "Seletor de precisão para barba e cabelo, mais cabeças para nariz, corpo e detalhes. 100 minutos de bateria.",
+    "es": "Selector de precisión para barba y pelo, más cabezales para nariz, cuerpo y detalles. 100 minutos de batería."
+   },
+   "image": "p-braun-bt7.jpg"
   },
   {
    "id": "american-crew-fiber",
@@ -1099,7 +1102,8 @@
     "fr": "Crème de nuit légère à la niacinamide et aux céramides. Répare la peau sèche pendant la nuit.",
     "pt": "Creme noturno leve com niacinamida e ceramidas. Recupera a pele seca durante a noite.",
     "es": "Crema de noche ligera con niacinamida y ceramidas. Repara la piel seca de noche."
-   }
+   },
+   "image": "p-cerave-pm.jpg"
   },
   {
    "id": "prada-luna-rossa-carbon",
