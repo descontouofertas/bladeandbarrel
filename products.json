@@ -1801,7 +1801,8 @@
     "fr": "Déodorant sans aluminium qui tient vraiment. Plein de senteurs au choix.",
     "pt": "Desodorante sem alumínio que realmente dura. Vários aromas.",
     "es": "Desodorante sin aluminio que de verdad dura. Muchos aromas."
-   }
+   },
+   "image": "p-native-deodorant.jpg"
   },
   {
    "id": "dior-homme-intense",
@@ -1822,34 +1823,36 @@
     "fr": "Iris, cacao et bois. Élégant et différent, parfait pour le soir.",
     "pt": "Íris, cacau e madeiras. Elegante e diferente, perfeito para a noite.",
     "es": "Iris, cacao y maderas. Elegante y distinto, perfecto para la noche."
-   }
+   },
+   "image": "p-dior-homme-intense.jpg"
   },
   {
    "id": "art-of-shaving-kit",
    "store": "Amazon",
-   "brand": "The Art of Shaving",
-   "title": "Sandalwood 4 Elements Kit",
-   "kind": "Shaving kit",
+   "brand": "GENTS",
+   "title": "Timber & Lather 4-Piece Shaving Set",
+   "kind": "Shaving gift set",
    "category": "beard",
    "tags": [
     "sensitive"
    ],
-   "why": "Pre-shave oil, cream and balm for a barbershop shave at home.",
-   "search": "Art of Shaving Sandalwood kit",
+   "why": "Brush, stand, wooden bowl and cedar & pine shave soap. A classic wet-shave set that makes a great gift.",
+   "search": "GENTS Timber Lather shaving set",
    "featured": false,
    "rank": 99919,
    "added": "2026-12-19T14:22:18.605269Z",
    "why_i18n": {
-    "fr": "Huile avant-rasage, crème et baume pour un rasage de barbier à la maison.",
-    "pt": "Óleo pré-barba, creme e bálsamo para um barbear de barbearia em casa.",
-    "es": "Aceite, crema y bálsamo para un afeitado de barbería en casa."
-   }
+    "fr": "Blaireau, support, bol en bois et savon à raser cèdre et pin. Un set de rasage classique, parfait en cadeau.",
+    "pt": "Pincel, suporte, cumbuca de madeira e sabonete de barbear de cedro e pinho. Kit clássico de barbear, ótimo para presente.",
+    "es": "Brocha, soporte, cuenco de madera y jabón de afeitar de cedro y pino. Un set clásico de afeitado, ideal para regalar."
+   },
+   "image": "p-art-of-shaving-kit.jpg"
   },
   {
    "id": "aquaphor-lip",
    "store": "Amazon",
-   "brand": "Aquaphor",
-   "title": "Lip Repair",
+   "brand": "Eucerin",
+   "title": "Aquaphor SOS Lip Repair 10 ml",
    "kind": "Lip balm",
    "category": "skincare",
    "tags": [
@@ -1857,7 +1860,7 @@
     "budget"
    ],
    "why": "Fixes chapped lips fast. Unscented and shine-free.",
-   "search": "Aquaphor Lip Repair",
+   "search": "Eucerin Aquaphor SOS lip repair",
    "featured": false,
    "rank": 99918,
    "added": "2026-12-19T14:22:18.605269Z",
@@ -1865,7 +1868,8 @@
     "fr": "Répare vite les lèvres gercées. Sans parfum et sans brillance.",
     "pt": "Recupera lábios rachados rápido. Sem perfume e sem brilho.",
     "es": "Repara labios agrietados rápido. Sin perfume ni brillo."
-   }
+   },
+   "image": "p-aquaphor-lip.jpg"
   },
   {
    "id": "terre-hermes",
@@ -1884,13 +1888,14 @@
     "fr": "Orange, pierre à fusil et vétiver. Un classique mature pour le travail.",
     "pt": "Laranja, pederneira e vetiver. Um clássico maduro para o trabalho.",
     "es": "Naranja, pedernal y vetiver. Un clásico maduro para el trabajo."
-   }
+   },
+   "image": "p-terre-hermes.jpg"
   },
   {
    "id": "taylor-shaving-cream",
    "store": "Amazon",
    "brand": "Taylor of Old Bond Street",
-   "title": "Sandalwood Shaving Cream Bowl",
+   "title": "Sandalwood Shaving Cream Tin 75 ml",
    "kind": "Shaving cream",
    "category": "beard",
    "tags": [
@@ -1905,7 +1910,8 @@
     "fr": "Une crème à raser anglaise classique qui dure des mois.",
     "pt": "Um creme de barbear inglês clássico que dura meses.",
     "es": "Una crema de afeitar inglesa clásica que dura meses."
-   }
+   },
+   "image": "p-taylor-shaving-cream.jpg"
   },
   {
    "id": "gucci-guilty",
