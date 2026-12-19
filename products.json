@@ -408,43 +408,45 @@
   {
    "id": "baxter-sea-salt",
    "store": "Amazon",
-   "brand": "Baxter of California",
-   "title": "Sea Salt Spray",
+   "brand": "Viking Revolution",
+   "title": "Sea Salt Spray 260 ml, pack of 2",
    "kind": "Texture spray",
    "category": "hair",
    "tags": [],
-   "why": "Beach-day texture and volume before blow-drying. Great for longer hair.",
-   "search": "Baxter of California Sea Salt Spray",
+   "why": "Adds volume and texture with a light hold and a natural matte finish. Kelp, aloe vera and red algae.",
+   "search": "Viking Revolution Sea Salt Spray",
    "featured": false,
    "rank": 99982,
    "added": "2026-12-18T23:51:38.104569Z",
    "why_i18n": {
-    "fr": "Texture et volume « retour de plage » avant le séchage. Top sur cheveux mi-longs.",
-    "pt": "Textura e volume de praia antes do secador. Ótimo para cabelo médio.",
-    "es": "Textura y volumen de playa antes del secador. Ideal para pelo medio."
-   }
+    "fr": "Donne du volume et de la texture, tenue légère et fini naturel. Varech, aloe vera et algue rouge.",
+    "pt": "Dá volume e textura com fixação leve e acabamento natural. Com algas e aloe vera.",
+    "es": "Aporta volumen y textura con fijación ligera y acabado natural. Con algas y aloe vera."
+   },
+   "image": "p-baxter-sea-salt.jpg"
   },
   {
    "id": "ordinary-niacinamide",
    "store": "Amazon",
-   "brand": "The Ordinary",
-   "title": "Niacinamide 10% + Zinc 1%",
+   "brand": "COSRX",
+   "title": "The Niacinamide 15 Serum 20 ml",
    "kind": "Oil-control serum",
    "category": "skincare",
    "tags": [
     "oily",
     "budget"
    ],
-   "why": "Helps with shine and visible pores for less than the price of lunch.",
-   "search": "The Ordinary Niacinamide 10% Zinc 1%",
+   "why": "15% niacinamide with zinc PCA to control oil and tighten the look of pores.",
+   "search": "COSRX The Niacinamide 15 serum",
    "featured": false,
    "rank": 99981,
    "added": "2026-12-18T23:51:38.104569Z",
    "why_i18n": {
-    "fr": "Aide contre la brillance et les pores visibles, pour le prix d'un sandwich.",
-    "pt": "Ajuda com o brilho e os poros aparentes, pelo preço de um lanche.",
-    "es": "Ayuda con el brillo y los poros visibles por menos que un almuerzo."
-   }
+    "fr": "15 % de niacinamide et du zinc PCA pour contrôler le sébum et resserrer l'aspect des pores.",
+    "pt": "15% de niacinamida com zinco PCA para controlar a oleosidade e reduzir a aparência dos poros.",
+    "es": "15% de niacinamida con zinc PCA para controlar el sebo y reducir la apariencia de los poros."
+   },
+   "image": "p-ordinary-niacinamide.jpg"
   },
   {
    "id": "lattafa-fakhar",
@@ -466,20 +468,21 @@
     "fr": "Lavande propre, gingembre et bois. Un parfum facile pour tous les jours au travail.",
     "pt": "Lavanda limpa, gengibre e madeiras. Um perfume fácil para o dia a dia no trabalho.",
     "es": "Lavanda limpia, jengibre y maderas. Un aroma fácil para el día a día en el trabajo."
-   }
+   },
+   "image": "p-lattafa-fakhar.jpg"
   },
   {
    "id": "viking-kit",
    "store": "Amazon",
    "brand": "Viking Revolution",
-   "title": "Beard Care Kit (oil, balm, brush, comb)",
+   "title": "Ultimate Beard Care Kit (oil, balm, brush, comb, scissors)",
    "kind": "Beard kit",
    "category": "beard",
    "tags": [
     "budget"
    ],
    "why": "Everything to start a beard routine in one box. A favorite gift.",
-   "search": "Viking Revolution Beard Care Kit",
+   "search": "Viking Revolution Ultimate Beard Care Kit",
    "featured": false,
    "rank": 99979,
    "added": "2026-12-18T23:51:38.104569Z",
@@ -487,7 +490,8 @@
     "fr": "Tout pour commencer une routine barbe dans une seule boîte. Un cadeau qui plaît.",
     "pt": "Tudo para começar a cuidar da barba numa caixa só. Ótimo presente.",
     "es": "Todo para empezar a cuidar la barba en una caja. Un regalo que siempre gusta."
-   }
+   },
+   "image": "p-viking-kit.jpg"
   },
   {
    "id": "nizoral",
@@ -508,13 +512,14 @@
     "fr": "Un shampoing de pharmacie contre les pellicules et le cuir chevelu qui gratte. Deux fois par semaine.",
     "pt": "Xampu de farmácia contra caspa e coceira no couro cabeludo. Duas vezes por semana.",
     "es": "Champú de farmacia contra la caspa y el picor. Dos veces por semana."
-   }
+   },
+   "image": "p-nizoral.jpg"
   },
   {
    "id": "pc-bha",
    "store": "Amazon",
    "brand": "Paula's Choice",
-   "title": "Skin Perfecting 2% BHA Liquid",
+   "title": "Skin Perfecting 2% BHA Liquid Exfoliant 30 ml",
    "kind": "Exfoliant",
    "category": "skincare",
    "tags": [
@@ -529,7 +534,8 @@
     "fr": "Un exfoliant culte contre les points noirs et le grain de peau irrégulier. Quelques soirs par semaine.",
     "pt": "Esfoliante cult para cravos e textura irregular. Use algumas noites por semana.",
     "es": "Exfoliante de culto para puntos negros y textura irregular. Unas noches por semana."
-   }
+   },
+   "image": "p-pc-bha.jpg"
   },
   {
    "id": "alharamain-amber-oud",
